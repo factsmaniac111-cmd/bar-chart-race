@@ -10,14 +10,39 @@ on:
       total_frames:
         description: "Total frames in the video"
         required: true
-        default: "32460"
+        default: "10260"
       chunks:
         description: "Number of parallel runners (must match matrix count)"
         required: true
         default: "20"
 
 jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Bundle Remotion project once
+        run: npx remotion bundle src/index.ts --out-dir=build
+
+      - name: Upload prebuilt bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: remotion-bundle
+          path: build
+
   render_chunks:
+    needs: bundle
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -45,6 +70,12 @@ jobs:
       - name: Ensure Remotion browser
         run: npx remotion browser ensure
 
+      - name: Download prebuilt bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: remotion-bundle
+          path: build
+
       - name: Calculate frame range & render chunk
         run: |
           TOTAL=${{ github.event.inputs.total_frames }}
@@ -57,7 +88,7 @@ jobs:
             END=$(( TOTAL - 1 ))
           fi
           echo "Rendering chunk $IDX: frames $START to $END"
-          npx remotion render src/index.ts "${{ github.event.inputs.composition }}" \
+          npx remotion render build "${{ github.event.inputs.composition }}" \
             "out/part_${IDX}.mp4" \
             --frames="${START}-${END}" \
             --jpeg-quality=80 \
