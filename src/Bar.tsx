@@ -1,0 +1,296 @@
+import React from 'react';
+import { Img, staticFile } from 'remotion';
+import { Flag } from './Flag';
+
+export interface BarProps {
+  id: string;
+  name: string;
+  ticker?: string;
+  glyph?: string;
+  symbolDesc?: string;
+  title?: string;
+  country?: string;
+  color: string;
+  avatar?: string;
+  value?: number;
+  width: number;
+  translateY: number;
+  opacity: number;
+  height?: number;
+  logoScale?: number;
+  imageScale?: number;
+  isLeader?: boolean;
+  zIndex?: number;
+  rank?: number;
+  smoothedRank?: number;
+  frame?: number;
+  numberColor?: string;
+  nameFontSize?: string;
+  simpleColor?: boolean;
+  imagePosition?: string;
+  rating?: string;
+}
+
+export const UNIFIED_FONT =
+  'Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
+
+// Global cumulative revenue / value formatted as full USD integers with commas (e.g. $3,820,000,000)
+export function formatMarketCap(val: number): string {
+  if (!val || val <= 0) return '$0';
+  return `$${Math.round(val * 1_000_000).toLocaleString('en-US')}`;
+}
+
+export const formatCelebrants = formatMarketCap;
+export const formatConsoleSales = formatMarketCap;
+export const formatNetWorth = formatMarketCap;
+export const formatPopularityNumber = formatMarketCap;
+export const formatRating = formatMarketCap;
+export const formatPopulation = formatMarketCap;
+
+export const Bar: React.FC<BarProps> = React.memo(({
+  id,
+  name,
+  country,
+  color = '#2563eb',
+  avatar,
+  value = 0,
+  width,
+  translateY,
+  opacity,
+  height = 90,
+  logoScale,
+  imageScale = 1,
+  isLeader = false,
+  zIndex = 1,
+  numberColor,
+  nameFontSize,
+  imagePosition = 'center 20%',
+  rating,
+}) => {
+  // On white background: crisp dark slate for standard bars, rich amber for leader
+  const textColor = numberColor || (isLeader ? '#b45309' : '#0f172a');
+
+  // Gradient for the bar: luminous, vibrant, solid 100% opaque
+  const barGradient = `linear-gradient(90deg, ${color} 0%, ${color} 100%)`;
+
+  // Bar length strictly represents the actual value
+  const barWidth = Math.max(0, width);
+
+  // Fixed, consistent sizing so elements NEVER snap or wobble as barWidth changes
+  const logoHeight = height;
+  const logoWidth = logoScale ? Math.round(height * logoScale) : height;
+
+  // Country flag inside bar (3:2 ratio) - fixed size to prevent layout jumps
+  const flagHeight = 52;
+  const flagWidth = Math.round((flagHeight * 3) / 2);
+
+  // Bold artist name text - crisp, fixed font size per bar so text never resizes or clips on short bars
+  const nameLen = name.length;
+  const uniformNameFontSize = `${nameLen > 15 ? 44 : nameLen > 12 ? 50 : 60}px`;
+
+  // Very big numerical value outside the bar
+  const valueFontSize = Math.round(height * 0.52);
+
+  // Smooth sub-pixel horizontal bar offset prevents 1px stepping during slow 8s/year motion;
+  // vertical rank position stays integer-snapped so settled bars remain rock-solid
+  const FULL_BAR_WIDTH = 1920;
+  const smoothBarWidth = Number(barWidth.toFixed(2));
+  const roundedTranslateY = Math.round(translateY);
+  const barOffsetX = Number((smoothBarWidth - FULL_BAR_WIDTH).toFixed(2));
+
+  return (
+    <div
+      id={`bar-${id}`}
+      style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width: '1920px',
+        height: `${height}px`,
+        transform: `translate3d(0px, ${roundedTranslateY}px, 0px)`,
+        opacity,
+        zIndex,
+        pointerEvents: 'none',
+      }}
+    >
+      {/* ── 1. Main Solid Bar (Integer-snapped single horizontal transform, fixed inner layer so content NEVER wobbles) ── */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          width: `${FULL_BAR_WIDTH}px`,
+          height: `${height}px`,
+          transform: `translate3d(${barOffsetX}px, 0px, 0px)`,
+          backfaceVisibility: 'hidden',
+          background: barGradient,
+          borderRadius: '0 20px 20px 0',
+          boxSizing: 'border-box',
+          overflow: 'hidden',
+          border: isLeader
+            ? '2.5px solid #f59e0b'
+            : '1px solid rgba(0, 0, 0, 0.08)',
+          borderLeft: 'none',
+          boxShadow: isLeader
+            ? `0 4px 16px rgba(245, 158, 11, 0.35)`
+            : `0 2px 6px rgba(0, 0, 0, 0.07)`,
+        }}
+      >
+        {/* Subtle glass reflection highlight */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 0,
+            left: 0,
+            right: 0,
+            height: '40%',
+            background: 'linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 100%)',
+            pointerEvents: 'none',
+          }}
+        />
+
+        {/* Fixed Right-Pinned Content Layer (NEVER reflows as bar grows) */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 0,
+            right: 0,
+            height: `${height}px`,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'flex-end',
+            gap: '14px',
+            zIndex: 2,
+            whiteSpace: 'nowrap',
+            transform: 'translateZ(0)',
+          }}
+        >
+          {/* Optional IMDb Rating (clean star + value directly on bar, slightly left of flag & bigger) */}
+          {rating && (
+            <div
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                padding: 0,
+                marginRight: '18px',
+                flexShrink: 0,
+              }}
+            >
+              <span
+                style={{
+                  color: '#fbbf24',
+                  fontSize: `${Math.round(height * 0.56)}px`,
+                  lineHeight: 1,
+                  textShadow: '0 2px 5px rgba(0,0,0,0.45)',
+                }}
+              >
+                ★
+              </span>
+              <span
+                style={{
+                  color: '#ffffff',
+                  fontSize: `${Math.round(height * 0.56)}px`,
+                  fontWeight: 950,
+                  fontFamily: UNIFIED_FONT,
+                  fontVariantNumeric: 'tabular-nums',
+                  lineHeight: 1,
+                  textShadow: '0 2px 5px rgba(0,0,0,0.45)',
+                }}
+              >
+                {rating}
+              </span>
+            </div>
+          )}
+
+          {/* 1. Country Flag (Right-aligned before Name) */}
+          <Flag country={country || 'USA'} width={flagWidth} height={flagHeight} />
+
+          {/* 2. Artist Name (Crisp, non-wobbling fixed typography) */}
+          <span
+            style={{
+              color: '#ffffff',
+              fontSize: nameFontSize || uniformNameFontSize,
+              fontWeight: 900,
+              fontFamily: UNIFIED_FONT,
+              letterSpacing: '-0.4px',
+              lineHeight: 1,
+              whiteSpace: 'nowrap',
+              textShadow: '0 2px 4px rgba(0,0,0,0.45)',
+              userSelect: 'none',
+              WebkitFontSmoothing: 'antialiased',
+              textRendering: 'geometricPrecision',
+            }}
+          >
+            {name}
+          </span>
+
+          {/* 3. Artist Portrait Badge (Completely at the right edge of the bar) */}
+          <div
+            style={{
+              width: `${logoWidth}px`,
+              height: `${logoHeight}px`,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              flexShrink: 0,
+              backgroundColor: 'rgba(255, 255, 255, 0.14)',
+              padding: 0,
+              margin: 0,
+              borderRadius: '0 18px 18px 0',
+              overflow: 'hidden',
+              zIndex: 2,
+            }}
+          >
+            <Img
+              src={staticFile(avatar || `web_series/${id}.jpg`)}
+              alt={name}
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                objectPosition: imagePosition,
+                transform: imageScale !== 1 ? `scale(${imageScale})` : undefined,
+                transformOrigin: 'center 38%',
+                display: 'block',
+              }}
+            />
+          </div>
+        </div>
+      </div>
+
+      {/* ── 2. Outside Bar: Sales Value in Crisp Tabular Numbers (Integer GPU-translated) ── */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          transform: `translate3d(${(smoothBarWidth + 16).toFixed(2)}px, 0px, 0px)`,
+          backfaceVisibility: 'hidden',
+          display: 'flex',
+          alignItems: 'center',
+          height: `${height}px`,
+          whiteSpace: 'nowrap',
+        }}
+      >
+        <span
+          style={{
+            color: textColor,
+            fontSize: `${valueFontSize}px`,
+            fontWeight: 950,
+            fontFamily: UNIFIED_FONT,
+            fontVariantNumeric: 'tabular-nums',
+            letterSpacing: '-0.5px',
+            userSelect: 'none',
+            WebkitFontSmoothing: 'antialiased',
+            textShadow: isLeader
+              ? '0 1px 2px rgba(245, 158, 11, 0.18)'
+              : 'none',
+          }}
+        >
+          {formatMarketCap(value)}
+        </span>
+      </div>
+    </div>
+  );
+});

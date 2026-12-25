@@ -1,10 +1,63 @@
-import "./index.css";
-import { MyComposition } from "./Composition";
+import { Composition } from 'remotion';
+import { MyComposition } from './Composition';
+import { Thumbnail } from './Thumbnail';
+import { LineChartRace } from './line';
+import { LineThumbnail } from './linethumnail';
+import { ChessLineChartRace } from './ChessLineChart';
+import { ChessLineThumbnail } from './ChessLineThumbnail';
+import { TOTAL_RACE_DURATION_FRAMES, OUTRO_DURATION_IN_FRAMES } from './data';
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      <MyComposition />
+      <Composition
+        id="ChessLineChartRace"
+        component={ChessLineChartRace}
+        durationInFrames={6930}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ChessLineThumbnail"
+        component={ChessLineThumbnail}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="LineChartRace"
+        component={LineChartRace}
+        durationInFrames={3700}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="LineThumbnail"
+        component={LineThumbnail}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="BarChartRace"
+        component={MyComposition}
+        durationInFrames={TOTAL_RACE_DURATION_FRAMES + OUTRO_DURATION_IN_FRAMES}
+        fps={60}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Thumbnail"
+        component={Thumbnail}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
     </>
   );
 };

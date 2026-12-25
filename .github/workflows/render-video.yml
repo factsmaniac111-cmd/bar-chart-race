@@ -1,0 +1,159 @@
+name: Render Bar Chart Race (Matrix Sharding)
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: 'Remotion composition ID'
+        required: true
+        default: 'BarChartRace'
+        type: string
+      shards:
+        description: 'Number of parallel render runners (e.g. 4, 8, 12)'
+        required: true
+        default: '8'
+        type: choice
+        options:
+          - '4'
+          - '8'
+          - '12'
+          - '16'
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.calc.outputs.matrix }}
+      total_frames: ${{ steps.calc.outputs.total_frames }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Calculate frame shard ranges
+        id: calc
+        env:
+          COMPOSITION_ID: ${{ github.event.inputs.composition }}
+          SHARD_COUNT: ${{ github.event.inputs.shards }}
+        run: |
+          node -e "
+            const { execSync } = require('child_process');
+            const compId = process.env.COMPOSITION_ID;
+            const shards = Math.max(1, parseInt(process.env.SHARD_COUNT, 10) || 8);
+            const raw = execSync('npx remotion compositions src/index.ts --quiet', { encoding: 'utf8' });
+            const line = raw.split(/\r?\n/).find(l => l.trim().startsWith(compId + ' '));
+            if (!line) throw new Error('Composition not found: ' + compId + '\n' + raw);
+            // Parse frames from line like: BarChartRace  60  1920x1080  10260 (171.00 sec)
+            const match = line.match(/\b(\d+)\s+\([\d.]+\s+sec\)/);
+            if (!match) throw new Error('Could not parse frame count from: ' + line);
+            const totalFrames = parseInt(match[1], 10);
+            const perShard = Math.ceil(totalFrames / shards);
+            const items = [];
+            for (let i = 0; i < shards; i++) {
+              const start = i * perShard;
+              const end = Math.min(totalFrames - 1, (i + 1) * perShard - 1);
+              if (start <= end) {
+                items.push({ index: String(i).padStart(2, '0'), start, end });
+              }
+            }
+            const fs = require('fs');
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, 'total_frames=' + totalFrames + '\n');
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, 'matrix=' + JSON.stringify({ include: items }) + '\n');
+            console.log('Total frames:', totalFrames, 'Shards:', items);
+          "
+
+  render-shard:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium browser dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
+            libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
+            libgbm1 libasound2t64 || sudo apt-get install -y --no-install-recommends libasound2
+          npx remotion browser ensure
+
+      - name: Render shard ${{ matrix.index }} (frames ${{ matrix.start }}-${{ matrix.end }})
+        run: |
+          npx remotion render "${{ github.event.inputs.composition }}" "out/shard-${{ matrix.index }}.mp4" \
+            --frames="${{ matrix.start }}-${{ matrix.end }}" \
+            --muted \
+            --concurrency=100% \
+            --image-format=jpeg \
+            --jpeg-quality=90 \
+            --codec=h264 \
+            --pixel-format=yuv420p \
+            --x264-preset=veryfast \
+            --crf=19 \
+            --overwrite
+
+      - name: Upload shard artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.index }}
+          path: out/shard-${{ matrix.index }}.mp4
+          retention-days: 1
+
+  stitch:
+    needs: render-shard
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download all shards
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards
+          merge-multiple: true
+
+      - name: Concatenate shards and add looping background music
+        run: |
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+          ls -1 shards/shard-*.mp4 | sort | sed "s/^/file '/;s/$/'/" > concat.txt
+          cat concat.txt
+          ffmpeg -f concat -safe 0 -i concat.txt -c copy silent.mp4
+          if [ -f public/audio/bgm.mp3 ]; then
+            ffmpeg -i silent.mp4 -stream_loop -1 -i public/audio/bgm.mp3 \
+              -map 0:v:0 -map 1:a:0 \
+              -c:v copy -c:a aac -b:a 192k \
+              -shortest \
+              -movflags +faststart \
+              out_final.mp4
+          else
+            mv silent.mp4 out_final.mp4
+          fi
+          ls -lh out_final.mp4
+
+      - name: Upload final rendered video
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: out_final.mp4
+          retention-days: 7

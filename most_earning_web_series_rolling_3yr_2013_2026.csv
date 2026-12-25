@@ -1,0 +1,195 @@
+year,id,name,country,rolling_3yr_millions_usd
+2013,game_of_thrones,"Game of Thrones",uk,380
+2013,house_of_cards,"House of Cards",usa,165
+2013,orange_is_new_black,"Orange Is the New Black",usa,110
+2013,peaky_blinders,"Peaky Blinders",uk,35
+2014,game_of_thrones,"Game of Thrones",uk,510
+2014,house_of_cards,"House of Cards",usa,290
+2014,orange_is_new_black,"Orange Is the New Black",usa,235
+2014,peaky_blinders,"Peaky Blinders",uk,85
+2015,game_of_thrones,"Game of Thrones",uk,680
+2015,house_of_cards,"House of Cards",usa,410
+2015,orange_is_new_black,"Orange Is the New Black",usa,360
+2015,peaky_blinders,"Peaky Blinders",uk,140
+2015,narcos,"Narcos",usa,110
+2016,game_of_thrones,"Game of Thrones",uk,900
+2016,orange_is_new_black,"Orange Is the New Black",usa,360
+2016,house_of_cards,"House of Cards",usa,345
+2016,narcos,"Narcos",usa,260
+2016,peaky_blinders,"Peaky Blinders",uk,160
+2016,stranger_things,"Stranger Things",usa,145
+2016,the_crown,"The Crown",uk,95
+2017,game_of_thrones,"Game of Thrones",uk,1100
+2017,narcos,"Narcos",usa,390
+2017,stranger_things,"Stranger Things",usa,360
+2017,orange_is_new_black,"Orange Is the New Black",usa,320
+2017,house_of_cards,"House of Cards",usa,290
+2017,the_crown,"The Crown",uk,210
+2017,peaky_blinders,"Peaky Blinders",uk,205
+2017,ozark,"Ozark",usa,90
+2017,money_heist,"Money Heist",spain,65
+2018,game_of_thrones,"Game of Thrones",uk,1200
+2018,stranger_things,"Stranger Things",usa,520
+2018,narcos,"Narcos",usa,370
+2018,the_crown,"The Crown",uk,305
+2018,orange_is_new_black,"Orange Is the New Black",usa,260
+2018,house_of_cards,"House of Cards",usa,225
+2018,peaky_blinders,"Peaky Blinders",uk,225
+2018,money_heist,"Money Heist",spain,220
+2018,ozark,"Ozark",usa,195
+2018,yellowstone,"Yellowstone",usa,90
+2018,cobra_kai,"Cobra Kai",usa,55
+2019,game_of_thrones,"Game of Thrones",uk,1400
+2019,stranger_things,"Stranger Things",usa,635
+2019,money_heist,"Money Heist",spain,440
+2019,the_crown,"The Crown",uk,335
+2019,the_mandalorian,"The Mandalorian",usa,280
+2019,narcos,"Narcos",usa,280
+2019,ozark,"Ozark",usa,280
+2019,peaky_blinders,"Peaky Blinders",uk,245
+2019,orange_is_new_black,"Orange Is the New Black",usa,225
+2019,the_witcher,"The Witcher",usa,210
+2019,yellowstone,"Yellowstone",usa,195
+2019,house_of_cards,"House of Cards",usa,155
+2019,the_boys,"The Boys",usa,130
+2019,cobra_kai,"Cobra Kai",usa,120
+2020,game_of_thrones,"Game of Thrones",uk,1220
+2020,money_heist,"Money Heist",spain,625
+2020,the_mandalorian,"The Mandalorian",usa,620
+2020,stranger_things,"Stranger Things",usa,550
+2020,the_witcher,"The Witcher",usa,370
+2020,the_crown,"The Crown",uk,350
+2020,the_boys,"The Boys",usa,340
+2020,yellowstone,"Yellowstone",usa,340
+2020,ozark,"Ozark",usa,320
+2020,cobra_kai,"Cobra Kai",usa,265
+2020,bridgerton,"Bridgerton",uk,240
+2020,peaky_blinders,"Peaky Blinders",uk,230
+2020,narcos,"Narcos",usa,185
+2020,orange_is_new_black,"Orange Is the New Black",usa,175
+2020,house_of_cards,"House of Cards",usa,105
+2020,ted_lasso,"Ted Lasso",uk,85
+2021,game_of_thrones,"Game of Thrones",uk,1000
+2021,squid_game,"Squid Game",south_korea,891
+2021,the_mandalorian,"The Mandalorian",usa,810
+2021,money_heist,"Money Heist",spain,690
+2021,the_witcher,"The Witcher",usa,560
+2021,stranger_things,"Stranger Things",usa,500
+2021,the_boys,"The Boys",usa,470
+2021,yellowstone,"Yellowstone",usa,470
+2021,bridgerton,"Bridgerton",uk,410
+2021,cobra_kai,"Cobra Kai",usa,365
+2021,the_crown,"The Crown",uk,340
+2021,ozark,"Ozark",usa,300
+2021,ted_lasso,"Ted Lasso",uk,240
+2021,peaky_blinders,"Peaky Blinders",uk,220
+2021,narcos,"Narcos",usa,130
+2021,orange_is_new_black,"Orange Is the New Black",usa,127.5
+2021,house_of_cards,"House of Cards",usa,62.5
+2022,squid_game,"Squid Game",south_korea,1040
+2022,the_mandalorian,"The Mandalorian",usa,670
+2022,bridgerton,"Bridgerton",uk,640
+2022,game_of_thrones,"Game of Thrones",uk,630
+2022,yellowstone,"Yellowstone",usa,595
+2022,money_heist,"Money Heist",spain,570
+2022,stranger_things,"Stranger Things",usa,560
+2022,the_boys,"The Boys",usa,550
+2022,the_witcher,"The Witcher",usa,440
+2022,wednesday,"Wednesday",usa,420
+2022,cobra_kai,"Cobra Kai",usa,420
+2022,house_of_the_dragon,"House of the Dragon",usa,390
+2022,ted_lasso,"Ted Lasso",uk,360
+2022,the_crown,"The Crown",uk,350
+2022,ozark,"Ozark",usa,340
+2022,peaky_blinders,"Peaky Blinders",uk,210
+2022,reacher,"Reacher",usa,165
+2022,narcos,"Narcos",usa,90
+2022,orange_is_new_black,"Orange Is the New Black",usa,70
+2022,house_of_cards,"House of Cards",usa,45
+2023,squid_game,"Squid Game",south_korea,1180
+2023,wednesday,"Wednesday",usa,680
+2023,stranger_things,"Stranger Things",usa,610
+2023,yellowstone,"Yellowstone",usa,600
+2023,the_mandalorian,"The Mandalorian",usa,570
+2023,house_of_the_dragon,"House of the Dragon",usa,560
+2023,game_of_thrones,"Game of Thrones",uk,520
+2023,bridgerton,"Bridgerton",uk,520
+2023,the_boys,"The Boys",usa,470
+2023,ted_lasso,"Ted Lasso",uk,435
+2023,the_witcher,"The Witcher",usa,420
+2023,money_heist,"Money Heist",spain,385
+2023,the_last_of_us,"The Last of Us",usa,360
+2023,reacher,"Reacher",usa,355
+2023,the_crown,"The Crown",uk,350
+2023,cobra_kai,"Cobra Kai",usa,335
+2023,ozark,"Ozark",usa,245
+2023,peaky_blinders,"Peaky Blinders",uk,170
+2023,narcos,"Narcos",usa,75
+2023,orange_is_new_black,"Orange Is the New Black",usa,43.75
+2023,house_of_cards,"House of Cards",usa,32.5
+2024,house_of_the_dragon,"House of the Dragon",usa,860
+2024,wednesday,"Wednesday",usa,810
+2024,stranger_things,"Stranger Things",usa,660
+2024,bridgerton,"Bridgerton",uk,630
+2024,yellowstone,"Yellowstone",usa,620
+2024,squid_game,"Squid Game",south_korea,599
+2024,the_boys,"The Boys",usa,550
+2024,the_last_of_us,"The Last of Us",usa,520
+2024,the_mandalorian,"The Mandalorian",usa,510
+2024,reacher,"Reacher",usa,495
+2024,game_of_thrones,"Game of Thrones",uk,470
+2024,ted_lasso,"Ted Lasso",uk,370
+2024,fallout,"Fallout",usa,340
+2024,the_crown,"The Crown",uk,335
+2024,the_witcher,"The Witcher",usa,300
+2024,cobra_kai,"Cobra Kai",usa,240
+2024,money_heist,"Money Heist",spain,215
+2024,ozark,"Ozark",usa,195
+2024,peaky_blinders,"Peaky Blinders",uk,145
+2024,narcos,"Narcos",usa,60
+2024,orange_is_new_black,"Orange Is the New Black",usa,35
+2024,house_of_cards,"House of Cards",usa,27.5
+2025,the_last_of_us,"The Last of Us",usa,830
+2025,squid_game,"Squid Game",south_korea,820
+2025,wednesday,"Wednesday",usa,720
+2025,house_of_the_dragon,"House of the Dragon",usa,650
+2025,stranger_things,"Stranger Things",usa,640
+2025,fallout,"Fallout",usa,580
+2025,bridgerton,"Bridgerton",uk,540
+2025,yellowstone,"Yellowstone",usa,520
+2025,reacher,"Reacher",usa,510
+2025,the_mandalorian,"The Mandalorian",usa,480
+2025,the_boys,"The Boys",usa,480
+2025,game_of_thrones,"Game of Thrones",uk,400
+2025,ted_lasso,"Ted Lasso",uk,305
+2025,the_witcher,"The Witcher",usa,285
+2025,the_crown,"The Crown",uk,240
+2025,cobra_kai,"Cobra Kai",usa,205
+2025,money_heist,"Money Heist",spain,147.5
+2025,peaky_blinders,"Peaky Blinders",uk,122.5
+2025,ozark,"Ozark",usa,92.5
+2025,narcos,"Narcos",usa,57.5
+2025,orange_is_new_black,"Orange Is the New Black",usa,26.25
+2025,house_of_cards,"House of Cards",usa,22.5
+2026,squid_game,"Squid Game",south_korea,860
+2026,fallout,"Fallout",usa,820
+2026,stranger_things,"Stranger Things",usa,720
+2026,house_of_the_dragon,"House of the Dragon",usa,680
+2026,the_last_of_us,"The Last of Us",usa,630
+2026,wednesday,"Wednesday",usa,610
+2026,bridgerton,"Bridgerton",uk,560
+2026,the_boys,"The Boys",usa,500
+2026,yellowstone,"Yellowstone",usa,480
+2026,reacher,"Reacher",usa,455
+2026,game_of_thrones,"Game of Thrones",uk,360
+2026,the_mandalorian,"The Mandalorian",usa,350
+2026,the_witcher,"The Witcher",usa,220
+2026,ted_lasso,"Ted Lasso",uk,200
+2026,cobra_kai,"Cobra Kai",usa,195
+2026,the_crown,"The Crown",uk,150
+2026,peaky_blinders,"Peaky Blinders",uk,125
+2026,money_heist,"Money Heist",spain,115
+2026,ozark,"Ozark",usa,80
+2026,narcos,"Narcos",usa,55
+2026,orange_is_new_black,"Orange Is the New Black",usa,26.25
+2026,house_of_cards,"House of Cards",usa,22.5
