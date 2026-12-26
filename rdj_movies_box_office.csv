@@ -1,0 +1,88 @@
+Rank,Year,Movie,Role,Billing_Role_Type,Release_Category,Domestic_Gross_USD,International_Gross_USD,Worldwide_Gross_USD,Box_Office_Status,Notes
+1,2019,Avengers: Endgame,Tony Stark / Iron Man,Lead Ensemble,Theatrical (Reported Box Office),898471864,2044252799,2942724663,Final (Includes 2026 Encore Re-release),Includes Oct 2026 Avengers Endgame: Encore re-release; tracked on The Numbers
+2,2018,Avengers: Infinity War,Tony Stark / Iron Man,Lead Ensemble,Theatrical (Reported Box Office),678815482,1369342759,2048158241,Final,Verified via The Numbers
+3,2012,The Avengers,Tony Stark / Iron Man,Lead Ensemble,Theatrical (Reported Box Office),623357910,891742301,1515100211,Final,Verified via The Numbers
+4,2015,Avengers: Age of Ultron,Tony Stark / Iron Man,Lead Ensemble,Theatrical (Reported Box Office),459005868,936311111,1395316979,Final,Verified via The Numbers
+5,2026,Avengers: Doomsday,Victor von Doom / Doctor Doom,Lead Ensemble,Theatrical (Reported Box Office),519739013,758000000,1277739013,Active Theatrical Run (as of Dec 2026),"The Numbers movie page domestic total through Dec 24, 2026; person summary page lags at $494,940,792 dom / $1,252,940,792 ww"
+6,2013,Iron Man 3,Tony Stark / Iron Man,Lead,Theatrical (Reported Box Office),408992272,805638684,1214630956,Final,Verified via The Numbers
+7,2016,Captain America: Civil War,Tony Stark / Iron Man,Lead Ensemble,Theatrical (Reported Box Office),408084349,743815237,1151899586,Final,Verified via The Numbers
+8,2023,Oppenheimer,Lewis Strauss,Supporting,Theatrical (Reported Box Office),330078895,656113096,986191991,Final,Verified via The Numbers
+9,2017,Spider-Man: Homecoming,Tony Stark / Iron Man,Supporting,Theatrical (Reported Box Office),334580976,549249246,883830222,Final,Verified via The Numbers
+10,2010,Iron Man 2,Tony Stark / Iron Man,Lead,Theatrical (Reported Box Office),312433331,308723058,621156389,Final,Verified via The Numbers
+11,2008,Iron Man,Tony Stark / Iron Man,Lead,Theatrical (Reported Box Office),318604126,266273701,584877827,Final,Verified via The Numbers
+12,2011,Sherlock Holmes: A Game of Shadows,Sherlock Holmes,Lead,Theatrical (Reported Box Office),186848418,348815025,535663443,Final,Verified via The Numbers
+13,2025,The Fantastic Four: First Steps,Victor von Doom / Doctor Doom,Cameo (Uncredited),Theatrical (Reported Box Office),274286610,247572118,521858728,Final,Verified via The Numbers
+14,2009,Sherlock Holmes,Sherlock Holmes,Lead,Theatrical (Reported Box Office),209028679,289409533,498438212,Final,Verified via The Numbers
+15,2008,The Incredible Hulk,Tony Stark,Cameo (Uncredited),Theatrical (Reported Box Office),134806913,130766946,265573859,Final,Verified via The Numbers
+16,2020,Dolittle,Dr. John Dolittle,Lead,Theatrical (Reported Box Office),77047065,175354386,252401451,Final,Verified via The Numbers
+17,2010,Due Date,Peter Highman,Lead,Theatrical (Reported Box Office),100539043,111200000,211739043,Final,Verified via The Numbers
+18,2008,Tropic Thunder,Kirk Lazarus,Lead Ensemble,Theatrical (Reported Box Office),110515313,80629943,191145256,Final,Verified via The Numbers
+19,2003,Gothika,Dr. Pete Graham,Supporting,Theatrical (Reported Box Office),59588068,81896744,141484812,Final,Verified via The Numbers
+20,1998,U.S. Marshals,Special Agent John Royce,Supporting,Theatrical (Reported Box Office),57833603,45200000,103033603,Final (Mixed Sources),"The Numbers reports $57,833,603 domestic only; international $45,200,000 via Wikipedia franchise table"
+21,1999,Bowfinger,Jerry Renfro,Supporting,Theatrical (Reported Box Office),66458769,32241000,98699769,Final,Verified via The Numbers
+22,1986,Back to School,Derek Lutz,Supporting,Theatrical (Reported Box Office),91258000,,91258000,Domestic Only Tracked,Verified via The Numbers (no international split tracked)
+23,2006,The Shaggy Dog,Dr. Marcus Kozak,Supporting,Theatrical (Reported Box Office),61123569,26000000,87123569,Final,Verified via The Numbers
+24,2007,Zodiac,Paul Avery,Lead Ensemble,Theatrical (Reported Box Office),33080084,49947854,83027938,Final,Verified via The Numbers
+25,2014,The Judge,Hank Palmer,Lead,Theatrical (Reported Box Office),47119388,28954168,76073556,Final,Verified via The Numbers
+26,2016,The Nice Guys,Sid Shattuck,Cameo (Uncredited),Theatrical (Reported Box Office),36261763,35000000,71261763,Final,Uncredited cameo; verified via The Numbers movie page (excluded from RDJ person summary)
+27,2005,"Good Night, and Good Luck",Joseph Wershba,Supporting,Theatrical (Reported Box Office),31501218,25085683,56586901,Final,Verified via The Numbers
+28,1994,Natural Born Killers,Wayne Gale,Supporting,Theatrical (Reported Box Office),50282766,797,50283563,Final,Verified via The Numbers ($797 international tracked)
+29,2014,Chef,Marvin (Inez's First Husband),Cameo,Theatrical (Reported Box Office),31424004,15405305,46829309,Final,Verified via The Numbers
+30,2009,The Soloist,Steve Lopez,Lead,Theatrical (Reported Box Office),31853584,6668866,38522450,Final,Verified via The Numbers
+31,1991,Soapdish,David Seton Barnes,Supporting,Theatrical (Reported Box Office),36489888,,36489888,Domestic Only Tracked,Verified via The Numbers
+32,2000,Wonder Boys,Terry Crabtree,Supporting,Theatrical (Reported Box Office),19389454,14033031,33422485,Final,Verified via The Numbers
+33,1990,Air America,Billy Covington,Lead,Theatrical (Reported Box Office),30506847,2407668,32914515,Final,Verified via The Numbers
+34,1995,Home for the Holidays,Tommy Larson,Supporting,Theatrical (Reported Box Office),17468887,4650382,22119269,Final,Verified via The Numbers
+35,1994,Only You,Peter Wright,Lead,Theatrical (Reported Box Office),20042048,,20042048,Domestic Only Tracked,Verified via The Numbers
+36,1988,Johnny Be Good,Leo Wiggins,Supporting,Theatrical (Reported Box Office),17500399,,17500399,Domestic Only Tracked,Verified via The Numbers
+37,2005,Kiss Kiss Bang Bang,Harry Lockhart,Lead,Theatrical (Reported Box Office),4235837,12593627,16829464,Final,Verified via The Numbers
+38,1993,Heart and Souls,Thomas Reilly,Lead,Theatrical (Reported Box Office),16479685,,16479685,Domestic Only Tracked,Verified via The Numbers
+39,1985,Weird Science,Ian,Supporting,Theatrical (Reported Box Office),16316258,,16316258,Domestic Only Tracked,Verified via The Numbers
+40,1989,Chances Are,Alex Finch / Louie Jeffries,Lead,Theatrical (Reported Box Office),15939663,,15939663,Domestic Only Tracked,Verified via The Numbers
+41,1987,The Pick-up Artist,Jack Jericho,Lead,Theatrical (Reported Box Office),13290368,,13290368,Domestic Only Tracked,Verified via The Numbers
+42,1987,Less Than Zero,Julian Wells,Lead Ensemble,Theatrical (Reported Box Office),12396383,,12396383,Domestic Only Tracked,Verified via The Numbers
+43,1999,In Dreams,Vivian Thompson,Supporting,Theatrical (Reported Box Office),12017369,,12017369,Domestic Only Tracked,Verified via The Numbers
+44,1980,Up the Academy,Boy on Soccer Team,Uncredited Extra,Theatrical (Reported Box Office),10000000,,10000000,Domestic Only Tracked,Uncredited role; verified via The Numbers archive (excluded from RDJ person summary)
+45,1985,Tuff Turf,Jimmy Parker,Supporting,Theatrical (Reported Box Office),9369329,,9369329,Domestic Only Tracked,Verified via The Numbers movie page
+46,1992,Chaplin,Charlie Chaplin,Lead,Theatrical (Reported Box Office),9289349,,9289349,Domestic Only Tracked,Verified via The Numbers
+47,1989,True Believer,Roger Baron,Supporting,Theatrical (Reported Box Office),8742000,,8742000,Domestic Only Tracked,Verified via The Numbers
+48,2006,A Scanner Darkly,James Barris,Supporting,Theatrical (Reported Box Office),5501616,1903468,7405084,Final,Verified via The Numbers
+49,2007,Lucky You,Telephone Jack,Cameo,Theatrical (Reported Box Office),5755286,766543,6521829,Final,Verified via The Numbers
+50,1985,Girls Just Want to Have Fun,Punk Party Crasher,Uncredited Extra,Theatrical (Reported Box Office),6326051,,6326051,Domestic Only Tracked,Uncredited role; verified via The Numbers movie page (excluded from RDJ person summary)
+51,1984,Firstborn,Lee,Supporting,Theatrical (Reported Box Office),6200000,,6200000,Domestic Only Tracked,Verified via The Numbers
+52,1993,Short Cuts,Bill Bush,Ensemble,Theatrical (Reported Box Office),6110979,,6110979,Domestic Only Tracked,Verified via The Numbers
+53,1988,1969,Ralph Carr,Lead,Theatrical (Reported Box Office),5979011,,5979011,Domestic Only Tracked,Verified via The Numbers
+54,2008,Charlie Bartlett,Principal Nathan Gardner,Supporting,Theatrical (Reported Box Office),3950294,1345615,5295909,Final,"2007 festival premiere; Feb 22, 2008 US wide release per The Numbers"
+55,2000,Black and White,Terry Donager,Ensemble,Theatrical (Reported Box Office),5241315,,5241315,Domestic Only Tracked,"1999 festival premiere; Apr 5, 2000 US release per The Numbers"
+56,1995,Richard III,Earl Rivers,Supporting,Theatrical (Reported Box Office),2684904,1514430,4199334,Final,Verified via The Numbers
+57,1995,Restoration,Robert Merivel,Lead,Theatrical (Reported Box Office),4100000,,4100000,Domestic Only Tracked,Verified via The Numbers
+58,1997,One Night Stand,Charlie,Supporting,Theatrical (Reported Box Office),2642718,,2642718,Domestic Only Tracked,Verified via The Numbers
+59,1998,Two Girls and a Guy,Blake Allen,Lead,Theatrical (Reported Box Office),2057193,257833,2315026,Final,"1997 festival premiere; Apr 24, 1998 US release per The Numbers"
+60,2006,Fur: An Imaginary Portrait of Diane Arbus,Lionel Sweeney,Lead,Theatrical (Reported Box Office),223202,2057887,2281089,Final,Verified via The Numbers
+61,2006,A Guide to Recognizing Your Saints,Dito Montiel,Lead / Co-Producer,Theatrical (Reported Box Office),516139,1611255,2127394,Final,Verified via The Numbers
+62,1998,The Gingerbread Man,Clyde Pell,Supporting,Theatrical (Reported Box Office),1626593,,1626593,Domestic Only Tracked,Verified via The Numbers
+63,2005,Eros,Nick Penrose,Segment Lead ('Equilibrium'),Theatrical (Reported Box Office),188248,1347437,1535685,Final,"2004 festival premiere; Apr 8, 2005 US release per The Numbers"
+64,1983,Baby It's You,Stewart,Supporting,Theatrical (Reported Box Office),1312473,,1312473,Domestic Only Tracked,Verified via The Numbers
+65,2003,The Singing Detective,Dan Dark,Lead,Theatrical (Reported Box Office),336456,188291,524747,Final,Verified via The Numbers
+66,2006,Game 6,Steven Schwimmer,Supporting,Theatrical (Reported Box Office),129664,,129664,Domestic Only Tracked,"2005 festival premiere; Mar 10, 2006 US release per The Numbers"
+67,1999,Friends and Lovers,Hans,Supporting,Theatrical (Reported Box Office),100111,,100111,Domestic Only Tracked,Verified via The Numbers
+68,2012,Radio Unnameable,Himself,Documentary,Theatrical (Reported Box Office),24090,,24090,Domestic Only Tracked,Verified via The Numbers
+69,1997,Hugo Pool,Franz Mazur,Supporting,Theatrical (Reported Box Office),3620,,3620,Domestic Only Tracked,Verified via The Numbers
+,1970,Pound,Puppy,Feature Film Debut,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Early film directed by Robert Downey Sr.
+,1972,Greaser's Palace,Small Boy in Covered Wagon,Uncredited,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Uncredited appearance
+,1975,Two Tons of Turquoise to Taos Tonight,Himself,Documentary / Co-Producer,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Limited/archival documentary
+,1985,Deadwait,Unnamed,Short Film,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Short film
+,1986,America,Paulie Hackley,Supporting,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Limited release
+,1988,Rented Lips,Wolf Dangler,Supporting,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Limited release
+,1989,That's Adequate,Albert Einstein,Supporting,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Limited release
+,1990,Too Much Sun,Reed Richmond,Supporting,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Limited release
+,1993,The Last Party,Himself,Documentary / Writer,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Documentary
+,1994,Hail Caesar,Jerry,Cameo,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Direct-to-video / limited
+,1996,Danger Zone,Jim Scott,Supporting,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Limited/direct-to-video release
+,2001,The Last Party 2000,Himself,Documentary,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Documentary
+,2003,Charlie: The Life and Art of Charles Chaplin,Himself,Documentary,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Documentary
+,2003,Whatever We Do,Bobby,Short Film,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Short film
+,2005,Hubert Selby Jr.: It/ll Be Better Tomorrow,Narrator,Documentary (Voice),Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Documentary
+,2005,The Outsider,Himself,Documentary,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Documentary
+,2010,Love & Distrust,Rob ('Auto Motives'),Anthology Segment,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Direct-to-video anthology
+,2022,"""Sr.""",Himself,Documentary / Producer,Unreported / Limited / Direct-to-Video / Short / Documentary,,,,Unreported,Netflix documentary release

@@ -29,6 +29,7 @@ export interface BarProps {
   simpleColor?: boolean;
   imagePosition?: string;
   rating?: string;
+  yearBadge?: string;
 }
 
 export const UNIFIED_FONT =
@@ -66,6 +67,7 @@ export const Bar: React.FC<BarProps> = React.memo(({
   nameFontSize,
   imagePosition = 'center 20%',
   rating,
+  yearBadge,
 }) => {
   // On white background: crisp dark slate for standard bars, rich amber for leader
   const textColor = numberColor || (isLeader ? '#b45309' : '#0f172a');
@@ -84,9 +86,11 @@ export const Bar: React.FC<BarProps> = React.memo(({
   const flagHeight = 52;
   const flagWidth = Math.round((flagHeight * 3) / 2);
 
-  // Bold artist name text - crisp, fixed font size per bar so text never resizes or clips on short bars
+  // Larger, bold movie name text inside every bar
   const nameLen = name.length;
-  const uniformNameFontSize = `${nameLen > 15 ? 44 : nameLen > 12 ? 50 : 60}px`;
+  const uniformNameFontSize = `${
+    nameLen > 16 ? 40 : nameLen > 13 ? 46 : nameLen > 11 ? 52 : 58
+  }px`;
 
   // Very big numerical value outside the bar
   const valueFontSize = Math.round(height * 0.52);
@@ -165,15 +169,15 @@ export const Bar: React.FC<BarProps> = React.memo(({
             transform: 'translateZ(0)',
           }}
         >
-          {/* Optional IMDb Rating (clean star + value directly on bar, slightly left of flag & bigger) */}
-          {rating && (
+          {/* 1. IMDb Rating (star + score directly before movie name; replaces year/flag) */}
+          {rating ? (
             <div
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
-                gap: '6px',
+                gap: '5px',
                 padding: 0,
-                marginRight: '18px',
+                marginRight: '8px',
                 flexShrink: 0,
               }}
             >
@@ -201,10 +205,32 @@ export const Bar: React.FC<BarProps> = React.memo(({
                 {rating}
               </span>
             </div>
+          ) : yearBadge ? (
+            <div
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                padding: '6px 12px',
+                borderRadius: '10px',
+                backgroundColor: 'rgba(255, 255, 255, 0.22)',
+                border: '1.5px solid rgba(255, 255, 255, 0.45)',
+                color: '#ffffff',
+                fontSize: `${Math.round(height * 0.30)}px`,
+                fontWeight: 900,
+                fontFamily: UNIFIED_FONT,
+                fontVariantNumeric: 'tabular-nums',
+                letterSpacing: '0.2px',
+                lineHeight: 1,
+                flexShrink: 0,
+                textShadow: '0 1px 3px rgba(0,0,0,0.3)',
+              }}
+            >
+              {yearBadge}
+            </div>
+          ) : (
+            <Flag country={country || 'USA'} width={flagWidth} height={flagHeight} />
           )}
-
-          {/* 1. Country Flag (Right-aligned before Name) */}
-          <Flag country={country || 'USA'} width={flagWidth} height={flagHeight} />
 
           {/* 2. Artist Name (Crisp, non-wobbling fixed typography) */}
           <span
@@ -243,7 +269,7 @@ export const Bar: React.FC<BarProps> = React.memo(({
             }}
           >
             <Img
-              src={staticFile(avatar || `web_series/${id}.jpg`)}
+              src={staticFile(avatar || `rdj_movies/${id}.jpg`)}
               alt={name}
               style={{
                 width: '100%',

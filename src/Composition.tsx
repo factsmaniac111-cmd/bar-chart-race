@@ -14,6 +14,7 @@ import { toDynamicRatio } from './Gridlines';
 import {
   raceData,
   TOTAL_RACE_DURATION_FRAMES,
+  RACE_MOTION_DURATION_FRAMES,
   STEP_DURATION_IN_FRAMES,
   OUTRO_DURATION_IN_FRAMES,
   Participant,
@@ -26,8 +27,8 @@ const BAR_HEIGHT = 94;
 const BAR_GAP = 14;
 const TOP_OFFSET = 4;
 
-// Wider dynamic range (670px) so every bar length looks clearly distinct while leaving room for full USD labels
-const MIN_BAR_WIDTH = 470;
+// Dynamic travel range (580px) so every bar visibly grows & contracts smoothly without clipping
+const MIN_BAR_WIDTH = 560;
 const MAX_BAR_WIDTH = 1140;
 
 export const getYForRank = (rank: number): number => {
@@ -74,6 +75,7 @@ for (let i = 0; i < Y; i++) {
 
 const getHistoricalProgress = (frame: number): number => {
   if (frame <= 0) return 0;
+  if (frame >= RACE_MOTION_DURATION_FRAMES) return Y;
   if (frame >= stepStartFrames[Y]) return Y;
   for (let i = 0; i < Y; i++) {
     if (frame < stepStartFrames[i + 1]) {
@@ -149,18 +151,19 @@ for (let p = 0; p < P; p++) {
 }
 
 const smoothAxisMaxArray = new Float64Array(TOTAL_RACE_FRAMES);
+const smoothAxisMinArray = new Float64Array(TOTAL_RACE_FRAMES);
 const smoothAlphaArray = new Float32Array(TOTAL_RACE_FRAMES);
-// Pure continuous X-axis scaling (no discrete ceiling jumps, no exponent warping)
-// Keeps bar growth and background gridlines silky smooth at 60 FPS
+
+// Pure continuous X-axis ceiling & tight live Top-10 floor tracking (zero discrete jumps)
 const getTargetAxisMax = (leaderVal: number): number => {
-  return Math.max(20, leaderVal * 1.08);
+  return Math.max(10, leaderVal * 1.04);
 };
 
-// Constant fixed exponent (alpha = 1.25) keeps motion 100% silky smooth with ZERO warping
-// while creating clearly distinct visual bar lengths between close contenders
-const LINEAR_ALPHA = 1.25;
+// Dynamic scaling exponent for clean visual separation across all 10 bars
+const LINEAR_ALPHA = 0.62;
 
 let runningAxisMax = getTargetAxisMax(Math.max(0.1, initialVals[0]?.val ?? 0.1));
+let runningAxisMin = Math.max(0, (initialVals[Math.min(MAX_BARS - 1, initialVals.length - 1)]?.val ?? 0) * 0.9);
 let runningAlpha = LINEAR_ALPHA;
 
 for (let f = 0; f < TOTAL_RACE_FRAMES; f++) {
@@ -171,7 +174,7 @@ for (let f = 0; f < TOTAL_RACE_FRAMES; f++) {
   // Stable sort with hysteresis deadband so nearly-equal bars never swap/flicker rapidly
   frameItems.sort((a, b) => {
     const diff = b.val - a.val;
-    if (Math.abs(diff) > 0.35) return diff;
+    if (Math.abs(diff) > 0.05) return diff;
     if (f > 0) {
       const prevBase = (f - 1) * P;
       return rawRanks[prevBase + a.pIdx] - rawRanks[prevBase + b.pIdx];
@@ -186,32 +189,44 @@ for (let f = 0; f < TOTAL_RACE_FRAMES; f++) {
 
   for (let p = 0; p < P; p++) {
     const r = rawRanks[base + p];
-    // Calm, heavily damped rank tracking with snap-to-integer deadband so settled bars stay rock-solid
+    // Smooth rank tracking with snap-to-integer deadband so settled bars stay rock-solid
     const delta = r - currentVisualRank[p];
     if (Math.abs(delta) < 0.002) {
       currentVisualRank[p] = r;
     } else {
-      currentVisualRank[p] += delta * 0.032;
+      currentVisualRank[p] += delta * 0.065;
     }
     smoothRanks[base + p] = currentVisualRank[p];
   }
 
   const leaderVal = Math.max(0.1, frameItems[0]?.val ?? 0.1);
+  const tenthIdx = Math.min(MAX_BARS - 1, frameItems.length - 1);
+  const tenthVal = Math.max(0, frameItems[tenthIdx]?.val ?? 0);
   const targetAxisMax = getTargetAxisMax(leaderVal);
-  // Smooth continuous tracking with zero step jumps
-  runningAxisMax += (targetAxisMax - runningAxisMax) * 0.008;
-  if (runningAxisMax < leaderVal * 1.03) {
-    runningAxisMax = leaderVal * 1.03;
-  }
-  smoothAxisMaxArray[f] = runningAxisMax;
+  const targetAxisMin = tenthVal * 0.92;
 
-  // Constant linear scale keeps every bar's speed perfectly proportional to its data
+  // Smooth continuous tracking with zero step jumps so bars continuously expand/contract
+  runningAxisMax += (targetAxisMax - runningAxisMax) * 0.015;
+  if (runningAxisMax < leaderVal * 1.02) {
+    runningAxisMax = leaderVal * 1.02;
+  }
+  runningAxisMin += (targetAxisMin - runningAxisMin) * 0.015;
+
+  smoothAxisMaxArray[f] = runningAxisMax;
+  smoothAxisMinArray[f] = runningAxisMin;
+
+  // Constant exponent keeps every bar's relative speed smooth and predictable
   smoothAlphaArray[f] = runningAlpha;
 }
 
 const getSmoothAxisMax = (frame: number): number => {
   const cf = Math.max(0, Math.min(TOTAL_RACE_FRAMES - 1, Math.round(frame)));
   return smoothAxisMaxArray[cf];
+};
+
+const getSmoothAxisMin = (frame: number): number => {
+  const cf = Math.max(0, Math.min(TOTAL_RACE_FRAMES - 1, Math.round(frame)));
+  return smoothAxisMinArray[cf];
 };
 
 const getSmoothAlpha = (frame: number): number => {
@@ -238,7 +253,7 @@ export interface BreakoutSpotlight {
   rank: number; // 1..7
 }
 
-const SPOTLIGHT_DURATION_FRAMES = 240; // Exactly 4.0 seconds at 60 FPS
+const SPOTLIGHT_DURATION_FRAMES = 210; // 3.5 seconds at 60 FPS
 
 export const breakoutSpotlights: BreakoutSpotlight[] = [];
 const seenTop7 = new Set<number>();
@@ -250,15 +265,15 @@ for (let pIdx = 0; pIdx < P; pIdx++) {
   }
 }
 
-for (let f = 30; f < TOTAL_RACE_FRAMES; f++) {
+for (let f = 30; f < RACE_MOTION_DURATION_FRAMES; f++) {
   const base = f * P;
   for (let pIdx = 0; pIdx < P; pIdx++) {
     const r = rawRanks[base + pIdx];
-    // Trigger when an active singer enters Top 5 (#1 - #5) for the first time
+    // Trigger when an active movie enters Top 5 (#1 - #5) for the first time
     if (r <= 4 && !seenTop7.has(pIdx) && getContinuousValue(pIdx, f) > 0) {
       seenTop7.add(pIdx);
       const participant = masterParticipants[pIdx];
-      // Trim previous spotlight if overlapping so the new Top 5 entrant shows immediately for 4s
+      // Trim previous spotlight if overlapping so the new Top 5 entrant shows immediately
       if (breakoutSpotlights.length > 0) {
         const prev = breakoutSpotlights[breakoutSpotlights.length - 1];
         if (prev.endFrame > f) prev.endFrame = f;
@@ -267,7 +282,7 @@ for (let f = 30; f < TOTAL_RACE_FRAMES; f++) {
         pIdx,
         participant,
         startFrame: f,
-        endFrame: f + SPOTLIGHT_DURATION_FRAMES,
+        endFrame: Math.min(RACE_MOTION_DURATION_FRAMES, f + SPOTLIGHT_DURATION_FRAMES),
         rank: r + 1,
       });
     }
@@ -326,8 +341,8 @@ export const MyComposition: React.FC = () => {
   const currentStep = raceData[stepIdx];
   const localT = Math.max(0, Math.min(1, stepProgress - stepIdx));
   const currentYear = `${currentStep.year}`;
-  const isFinalStep = stepIdx === totalSteps - 1;
-  const monthIndex = isFinalStep ? 11 : Math.min(11, Math.floor(localT * 12));
+  const isAtEndHold = frame >= RACE_MOTION_DURATION_FRAMES;
+  const monthIndex = isAtEndHold ? 11 : Math.min(11, Math.floor(localT * 12));
   const currentMonth = MONTHS[monthIndex];
 
   // Map and evaluate all participants for current frame
@@ -349,11 +364,17 @@ export const MyComposition: React.FC = () => {
     .filter((b) => b.smoothedRank < MAX_BARS + 0.85)
     .map((b) => ({ ...b }));
 
-  // Instantaneous leader, smooth stepped axis ceiling & dynamic #1-vs-#2 scale exponent
+  // Instantaneous leader, smooth continuous ceiling & Top-10 floor for dynamic breathing bars
   const topRankItem = allBars.find((b) => b.instantaneousRank === 0) ?? visibleBars[0];
   const topLeaderValue = Math.max(0.1, topRankItem?.continuousValue ?? 0.1);
   const smoothAxisMax = Math.max(topLeaderValue, getSmoothAxisMax(frame));
+  const smoothAxisMin = Math.min(smoothAxisMax * 0.75, getSmoothAxisMin(frame));
   const smoothAlpha = getSmoothAlpha(frame);
+
+  // Subtle macro-growth cap: #1 bar itself visibly creeps forward across decades (1030px -> 1140px)
+  // even during long multi-year reigns while values keep climbing
+  const raceProgress = Math.max(0, Math.min(1, frame / Math.max(1, RACE_MOTION_DURATION_FRAMES)));
+  const dynamicMaxBarWidth = 1030 + raceProgress * (MAX_BAR_WIDTH - 1030);
 
   // Current #1 leader participant & high-res showcase image
   const leaderParticipant = topRankItem.participant;
@@ -373,12 +394,19 @@ export const MyComposition: React.FC = () => {
       const isLeader = instantaneousRank === 0;
       const animY = getYForRank(smoothedRank);
 
-      // Dynamic adaptive ratio: log-compressed when #1 leads big, linear+ when #1 & #2 are close
-      const valueRatio = toDynamicRatio(continuousValue, smoothAxisMax, smoothAlpha);
+      // Blend global ratio + live Top-10 spread ratio so EVERY bar visibly expands & contracts
+      // as both the ceiling (#1) and floor (#10) move — never stuck/locked at a fixed pixel width!
+      const globalRatio = toDynamicRatio(continuousValue, smoothAxisMax, smoothAlpha);
+      const spreadDenom = Math.max(1, smoothAxisMax - smoothAxisMin);
+      const spreadRaw = Math.max(0, Math.min(1, (continuousValue - smoothAxisMin) / spreadDenom));
+      const spreadRatio = Math.pow(spreadRaw, 0.72);
+      const valueRatio = 0.35 * globalRatio + 0.65 * spreadRatio;
 
-      // Pure continuous, monotonic bar width scaling with guaranteed minimum width + smooth extra length for #1 leader
-      const leaderBonus = Math.max(0, 1 - smoothedRank) * 60;
-      const targetBarWidth = MIN_BAR_WIDTH + valueRatio * (MAX_BAR_WIDTH - MIN_BAR_WIDTH) + leaderBonus;
+      // Smooth dynamic continuous bar width scaling; ONLY #1 leader extends smoothly up to 1400 px
+      const baseBarWidth = MIN_BAR_WIDTH + valueRatio * (dynamicMaxBarWidth - MIN_BAR_WIDTH);
+      const LEADER_TARGET_WIDTH = 1400;
+      const leaderExtra = Math.max(0, 1 - smoothedRank) * Math.max(0, LEADER_TARGET_WIDTH - baseBarWidth);
+      const targetBarWidth = baseBarWidth + leaderExtra;
 
       const barWidth = MIN_BAR_WIDTH + (targetBarWidth - MIN_BAR_WIDTH) * introExpansion;
 
@@ -414,6 +442,7 @@ export const MyComposition: React.FC = () => {
           rank={instantaneousRank}
           smoothedRank={smoothedRank}
           frame={frame}
+          rating={participant.rating ?? participant.glyph}
         />
       );
     }
@@ -470,7 +499,7 @@ export const MyComposition: React.FC = () => {
                 flexDirection: 'column',
                 alignItems: 'flex-end',
                 textAlign: 'right',
-                marginTop: '36px',
+                marginTop: '54px',
               }}
             >
               <div
@@ -503,7 +532,7 @@ export const MyComposition: React.FC = () => {
               </div>
             </div>
 
-            {/* ── BOTTOM SECTION: Game Name, Earning & Extra-Large Clean Artwork ── */}
+            {/* ── BOTTOM SECTION: Movie Name, Value & Poster Image ── */}
             <div
               style={{
                 width: '100%',
@@ -513,7 +542,7 @@ export const MyComposition: React.FC = () => {
                 textAlign: 'right',
               }}
             >
-              {/* 1. Epidemic Name */}
+              {/* 1. Movie Name */}
               <div
                 style={{
                   fontSize: showcaseParticipant.name.length > 22 ? '46px' : showcaseParticipant.name.length > 14 ? '54px' : '62px',
@@ -531,7 +560,7 @@ export const MyComposition: React.FC = () => {
                 {showcaseParticipant.name}
               </div>
 
-              {/* 2. Cumulative Estimated Revenue / Value */}
+              {/* 2. Worldwide Box Office Gross */}
               <div
                 style={{
                   fontSize: '40px',
@@ -549,7 +578,7 @@ export const MyComposition: React.FC = () => {
                 {formatMarketCap(showcaseValue)}
               </div>
 
-              {/* 3. Borderless Showcase Series Poster / Key Art */}
+              {/* 3. Borderless Showcase Movie Poster */}
               <div
                 style={{
                   width: '500px',

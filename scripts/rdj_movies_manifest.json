@@ -1,0 +1,331 @@
+[
+  {
+    "id": "avengers_endgame",
+    "name": "Avengers: Endgame",
+    "year": 2019,
+    "wiki": "Avengers: Endgame",
+    "worldwideUsd": 2942724663
+  },
+  {
+    "id": "avengers_infinity_war",
+    "name": "Avengers: Infinity War",
+    "year": 2018,
+    "wiki": "Avengers: Infinity War",
+    "worldwideUsd": 2048158241
+  },
+  {
+    "id": "the_avengers",
+    "name": "The Avengers",
+    "year": 2012,
+    "wiki": "The Avengers (2012 film)",
+    "worldwideUsd": 1515100211
+  },
+  {
+    "id": "avengers_age_of_ultron",
+    "name": "Avengers: Age of Ultron",
+    "year": 2015,
+    "wiki": "Avengers: Age of Ultron",
+    "worldwideUsd": 1395316979
+  },
+  {
+    "id": "avengers_doomsday",
+    "name": "Avengers: Doomsday",
+    "year": 2026,
+    "wiki": "Avengers: Doomsday",
+    "worldwideUsd": 1277739013
+  },
+  {
+    "id": "iron_man_3",
+    "name": "Iron Man 3",
+    "year": 2013,
+    "wiki": "Iron Man 3",
+    "worldwideUsd": 1214630956
+  },
+  {
+    "id": "captain_america_civil_war",
+    "name": "Captain America: Civil War",
+    "year": 2016,
+    "wiki": "Captain America: Civil War",
+    "worldwideUsd": 1151899586
+  },
+  {
+    "id": "oppenheimer",
+    "name": "Oppenheimer",
+    "year": 2023,
+    "wiki": "Oppenheimer (film)",
+    "worldwideUsd": 986191991
+  },
+  {
+    "id": "spider_man_homecoming",
+    "name": "Spider-Man: Homecoming",
+    "year": 2017,
+    "wiki": "Spider-Man: Homecoming",
+    "worldwideUsd": 883830222
+  },
+  {
+    "id": "iron_man_2",
+    "name": "Iron Man 2",
+    "year": 2010,
+    "wiki": "Iron Man 2",
+    "worldwideUsd": 621156389
+  },
+  {
+    "id": "iron_man",
+    "name": "Iron Man",
+    "year": 2008,
+    "wiki": "Iron Man (2008 film)",
+    "worldwideUsd": 584877827
+  },
+  {
+    "id": "sherlock_holmes_a_game_of_shadows",
+    "name": "Sherlock Holmes: A Game of Shadows",
+    "year": 2011,
+    "wiki": "Sherlock Holmes: A Game of Shadows",
+    "worldwideUsd": 535663443
+  },
+  {
+    "id": "the_fantastic_four_first_steps",
+    "name": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "wiki": "The Fantastic Four: First Steps",
+    "worldwideUsd": 521858728
+  },
+  {
+    "id": "sherlock_holmes",
+    "name": "Sherlock Holmes",
+    "year": 2009,
+    "wiki": "Sherlock Holmes (2009 film)",
+    "worldwideUsd": 498438212
+  },
+  {
+    "id": "the_incredible_hulk",
+    "name": "The Incredible Hulk",
+    "year": 2008,
+    "wiki": "The Incredible Hulk (film)",
+    "worldwideUsd": 265573859
+  },
+  {
+    "id": "dolittle",
+    "name": "Dolittle",
+    "year": 2020,
+    "wiki": "Dolittle (film)",
+    "worldwideUsd": 252401451
+  },
+  {
+    "id": "due_date",
+    "name": "Due Date",
+    "year": 2010,
+    "wiki": "Due Date (film)",
+    "worldwideUsd": 211739043
+  },
+  {
+    "id": "tropic_thunder",
+    "name": "Tropic Thunder",
+    "year": 2008,
+    "wiki": "Tropic Thunder",
+    "worldwideUsd": 191145256
+  },
+  {
+    "id": "gothika",
+    "name": "Gothika",
+    "year": 2003,
+    "wiki": "Gothika",
+    "worldwideUsd": 141484812
+  },
+  {
+    "id": "us_marshals",
+    "name": "U.S. Marshals",
+    "year": 1998,
+    "wiki": "U.S. Marshals (film)",
+    "worldwideUsd": 103033603
+  },
+  {
+    "id": "bowfinger",
+    "name": "Bowfinger",
+    "year": 1999,
+    "wiki": "Bowfinger",
+    "worldwideUsd": 98699769
+  },
+  {
+    "id": "back_to_school",
+    "name": "Back to School",
+    "year": 1986,
+    "wiki": "Back to School",
+    "worldwideUsd": 91258000
+  },
+  {
+    "id": "the_shaggy_dog",
+    "name": "The Shaggy Dog",
+    "year": 2006,
+    "wiki": "The Shaggy Dog (2006 film)",
+    "worldwideUsd": 87123569
+  },
+  {
+    "id": "zodiac",
+    "name": "Zodiac",
+    "year": 2007,
+    "wiki": "Zodiac (film)",
+    "worldwideUsd": 83027938
+  },
+  {
+    "id": "good_night_and_good_luck",
+    "name": "Good Night, and Good Luck",
+    "year": 2005,
+    "wiki": "Good Night, and Good Luck",
+    "worldwideUsd": 56586901
+  },
+  {
+    "id": "natural_born_killers",
+    "name": "Natural Born Killers",
+    "year": 1994,
+    "wiki": "Natural Born Killers",
+    "worldwideUsd": 50283563
+  },
+  {
+    "id": "the_soloist",
+    "name": "The Soloist",
+    "year": 2009,
+    "wiki": "The Soloist",
+    "worldwideUsd": 38522450
+  },
+  {
+    "id": "soapdish",
+    "name": "Soapdish",
+    "year": 1991,
+    "wiki": "Soapdish",
+    "worldwideUsd": 36489888
+  },
+  {
+    "id": "wonder_boys",
+    "name": "Wonder Boys",
+    "year": 2000,
+    "wiki": "Wonder Boys (film)",
+    "worldwideUsd": 33422485
+  },
+  {
+    "id": "air_america",
+    "name": "Air America",
+    "year": 1990,
+    "wiki": "Air America (film)",
+    "worldwideUsd": 32914515
+  },
+  {
+    "id": "home_for_the_holidays",
+    "name": "Home for the Holidays",
+    "year": 1995,
+    "wiki": "Home for the Holidays (1995 film)",
+    "worldwideUsd": 22119269
+  },
+  {
+    "id": "only_you",
+    "name": "Only You",
+    "year": 1994,
+    "wiki": "Only You (1994 film)",
+    "worldwideUsd": 20042048
+  },
+  {
+    "id": "johnny_be_good",
+    "name": "Johnny Be Good",
+    "year": 1988,
+    "wiki": "Johnny Be Good",
+    "worldwideUsd": 17500399
+  },
+  {
+    "id": "kiss_kiss_bang_bang",
+    "name": "Kiss Kiss Bang Bang",
+    "year": 2005,
+    "wiki": "Kiss Kiss Bang Bang",
+    "worldwideUsd": 16829464
+  },
+  {
+    "id": "heart_and_souls",
+    "name": "Heart and Souls",
+    "year": 1993,
+    "wiki": "Heart and Souls",
+    "worldwideUsd": 16479685
+  },
+  {
+    "id": "weird_science",
+    "name": "Weird Science",
+    "year": 1985,
+    "wiki": "Weird Science (film)",
+    "worldwideUsd": 16316258
+  },
+  {
+    "id": "chances_are",
+    "name": "Chances Are",
+    "year": 1989,
+    "wiki": "Chances Are (film)",
+    "worldwideUsd": 15939663
+  },
+  {
+    "id": "the_pick_up_artist",
+    "name": "The Pick-up Artist",
+    "year": 1987,
+    "wiki": "The Pick-up Artist (film)",
+    "worldwideUsd": 13290368
+  },
+  {
+    "id": "less_than_zero",
+    "name": "Less Than Zero",
+    "year": 1987,
+    "wiki": "Less Than Zero (film)",
+    "worldwideUsd": 12396383
+  },
+  {
+    "id": "up_the_academy",
+    "name": "Up the Academy",
+    "year": 1980,
+    "wiki": "Up the Academy",
+    "worldwideUsd": 10000000
+  },
+  {
+    "id": "tuff_turf",
+    "name": "Tuff Turf",
+    "year": 1985,
+    "wiki": "Tuff Turf",
+    "worldwideUsd": 9369329
+  },
+  {
+    "id": "chaplin",
+    "name": "Chaplin",
+    "year": 1992,
+    "wiki": "Chaplin (film)",
+    "worldwideUsd": 9289349
+  },
+  {
+    "id": "true_believer",
+    "name": "True Believer",
+    "year": 1989,
+    "wiki": "True Believer (1989 film)",
+    "worldwideUsd": 8742000
+  },
+  {
+    "id": "girls_just_want_to_have_fun",
+    "name": "Girls Just Want to Have Fun",
+    "year": 1985,
+    "wiki": "Girls Just Want to Have Fun (film)",
+    "worldwideUsd": 6326051
+  },
+  {
+    "id": "firstborn",
+    "name": "Firstborn",
+    "year": 1984,
+    "wiki": "Firstborn (1984 film)",
+    "worldwideUsd": 6200000
+  },
+  {
+    "id": "1969",
+    "name": "1969",
+    "year": 1988,
+    "wiki": "1969 (film)",
+    "worldwideUsd": 5979011
+  },
+  {
+    "id": "baby_its_you",
+    "name": "Baby It's You",
+    "year": 1983,
+    "wiki": "Baby It's You (film)",
+    "worldwideUsd": 1312473
+  }
+]
