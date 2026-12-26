@@ -26,94 +26,94 @@ const getThumbY = (rank: number): number => {
 
 const THUMBNAIL_MOVIES = [
   {
-    id: 'avengers_endgame',
-    name: 'Endgame',
-    rating: '8.4',
-    color: '#5b21b6',
-    value: 2942.724663,
-    width: 1410,
-    avatar: 'rdj_movies/avengers_endgame.jpg',
-  },
-  {
-    id: 'avengers_infinity_war',
-    name: 'Infinity War',
-    rating: '8.4',
-    color: '#b45309',
-    value: 2048.158241,
-    width: 1170,
-    avatar: 'rdj_movies/avengers_infinity_war.jpg',
-  },
-  {
-    id: 'the_avengers',
-    name: 'The Avengers',
-    rating: '8.0',
-    color: '#1d4ed8',
-    value: 1515.100211,
-    width: 1010,
-    avatar: 'rdj_movies/the_avengers.jpg',
-  },
-  {
-    id: 'avengers_age_of_ultron',
-    name: 'Age of Ultron',
-    rating: '7.3',
-    color: '#991b1b',
-    value: 1395.316979,
-    width: 960,
-    avatar: 'rdj_movies/avengers_age_of_ultron.jpg',
-  },
-  {
-    id: 'avengers_doomsday',
-    name: 'Doomsday',
-    rating: '6.8',
-    color: '#166534',
-    value: 1277.739013,
-    width: 915,
-    avatar: 'rdj_movies/avengers_doomsday.jpg',
-  },
-  {
-    id: 'iron_man_3',
-    name: 'Iron Man 3',
-    rating: '7.1',
+    id: 'deadpool_2',
+    name: 'Deadpool 2',
+    rating: '7.6',
     color: '#b91c1c',
-    value: 1214.630956,
-    width: 880,
-    avatar: 'rdj_movies/iron_man_3.jpg',
+    value: 786.4,
+    width: 1410,
+    avatar: 'brad_pitt_movies/deadpool_2.jpg',
   },
   {
-    id: 'captain_america_civil_war',
-    name: 'Civil War',
-    rating: '7.8',
-    color: '#1e3a8a',
-    value: 1151.899586,
-    width: 845,
-    avatar: 'rdj_movies/captain_america_civil_war.jpg',
-  },
-  {
-    id: 'oppenheimer',
-    name: 'Oppenheimer',
-    rating: '8.2',
-    color: '#ea580c',
-    value: 986.191991,
-    width: 785,
-    avatar: 'rdj_movies/oppenheimer.jpg',
-  },
-  {
-    id: 'spider_man_homecoming',
-    name: 'Homecoming',
-    rating: '7.4',
-    color: '#e11d48',
-    value: 883.830222,
-    width: 740,
-    avatar: 'rdj_movies/spider_man_homecoming.jpg',
-  },
-  {
-    id: 'iron_man_2',
-    name: 'Iron Man 2',
-    rating: '6.9',
+    id: 'f1',
+    name: 'F1',
+    rating: '7.6',
     color: '#dc2626',
-    value: 621.156389,
-    width: 645,
-    avatar: 'rdj_movies/iron_man_2.jpg',
+    value: 634.1,
+    width: 1230,
+    avatar: 'brad_pitt_movies/f1.jpg',
+  },
+  {
+    id: 'world_war_z',
+    name: 'World War Z',
+    rating: '7.0',
+    color: '#334155',
+    value: 540.0,
+    width: 1120,
+    avatar: 'brad_pitt_movies/world_war_z.jpg',
+  },
+  {
+    id: 'troy',
+    name: 'Troy',
+    rating: '7.3',
+    color: '#b45309',
+    value: 497.4,
+    width: 1060,
+    avatar: 'brad_pitt_movies/troy.jpg',
+  },
+  {
+    id: 'mr_and_mrs_smith',
+    name: 'Mr. & Mrs. Smith',
+    rating: '6.5',
+    color: '#991b1b',
+    value: 486.1,
+    width: 1030,
+    avatar: 'brad_pitt_movies/mr_and_mrs_smith.jpg',
+  },
+  {
+    id: 'oceans_eleven',
+    name: "Ocean's Eleven",
+    rating: '7.7',
+    color: '#1e3a8a',
+    value: 450.7,
+    width: 970,
+    avatar: 'brad_pitt_movies/oceans_eleven.jpg',
+  },
+  {
+    id: 'once_upon_a_time_in_hollywood',
+    name: 'Once Upon a Time',
+    rating: '7.6',
+    color: '#ea580c',
+    value: 379.2,
+    width: 920,
+    avatar: 'brad_pitt_movies/once_upon_a_time_in_hollywood.jpg',
+  },
+  {
+    id: 'se7en',
+    name: 'Se7en',
+    rating: '8.6',
+    color: '#1f2937',
+    value: 329.9,
+    width: 850,
+    avatar: 'brad_pitt_movies/se7en.jpg',
+  },
+  {
+    id: 'inglourious_basterds',
+    name: 'Inglourious Basterds',
+    rating: '8.4',
+    color: '#7f1d1d',
+    value: 321.0,
+    width: 820,
+    avatar: 'brad_pitt_movies/inglourious_basterds.jpg',
+  },
+  {
+    id: 'fight_club',
+    name: 'Fight Club',
+    rating: '8.8',
+    color: '#db2777',
+    value: 100.8,
+    width: 670,
+    avatar: 'brad_pitt_movies/fight_club.jpg',
   },
 ];
 
@@ -140,7 +140,7 @@ export const Thumbnail: React.FC = () => {
         }}
       />
 
-      {/* Top 10 RDJ Movies Bars */}
+      {/* Iconic Brad Pitt Movies Bars */}
       <div
         style={{
           position: 'absolute',
@@ -160,6 +160,8 @@ export const Thumbnail: React.FC = () => {
               ? '80px'
               : index === 1
               ? '72px'
+              : movie.name.length > 13
+              ? `${Math.round(barHeight * 0.56)}px`
               : `${Math.round(barHeight * 0.64)}px`;
 
           return (
@@ -175,8 +177,8 @@ export const Thumbnail: React.FC = () => {
               translateY={animY}
               opacity={1}
               height={barHeight}
-              logoScale={1.0}
-              imageScale={1.05}
+              logoScale={1.75}
+              imageScale={1.06}
               isLeader={isLeader}
               zIndex={40 - index}
               rank={index}

@@ -1,0 +1,436 @@
+[
+  {
+    "id": "hunk",
+    "name": "Hunk",
+    "year": 1987,
+    "wiki": "Hunk (1987 film)",
+    "worldwideM": 0.7
+  },
+  {
+    "id": "no_way_out",
+    "name": "No Way Out",
+    "year": 1987,
+    "wiki": "No Way Out (1987 film)",
+    "worldwideM": 35.5
+  },
+  {
+    "id": "no_mans_land",
+    "name": "No Man's Land",
+    "year": 1987,
+    "wiki": "No Man's Land (1987 film)",
+    "worldwideM": 2.9
+  },
+  {
+    "id": "less_than_zero",
+    "name": "Less than Zero",
+    "year": 1987,
+    "wiki": "Less than Zero (film)",
+    "worldwideM": 12.4
+  },
+  {
+    "id": "happy_together",
+    "name": "Happy Together",
+    "year": 1989,
+    "wiki": "Happy Together (1989 film)",
+    "worldwideM": 0.1
+  },
+  {
+    "id": "thelma_and_louise",
+    "name": "Thelma & Louise",
+    "year": 1991,
+    "wiki": "Thelma & Louise",
+    "worldwideM": 45.6
+  },
+  {
+    "id": "johnny_suede",
+    "name": "Johnny Suede",
+    "year": 1991,
+    "wiki": "Johnny Suede",
+    "worldwideM": 0.1
+  },
+  {
+    "id": "cool_world",
+    "name": "Cool World",
+    "year": 1992,
+    "wiki": "Cool World",
+    "worldwideM": 14.1
+  },
+  {
+    "id": "a_river_runs_through_it",
+    "name": "A River Runs Through It",
+    "year": 1992,
+    "wiki": "A River Runs Through It (film)",
+    "worldwideM": 43.4
+  },
+  {
+    "id": "kalifornia",
+    "name": "Kalifornia",
+    "year": 1993,
+    "wiki": "Kalifornia",
+    "worldwideM": 2.4
+  },
+  {
+    "id": "true_romance",
+    "name": "True Romance",
+    "year": 1993,
+    "wiki": "True Romance",
+    "worldwideM": 12.6
+  },
+  {
+    "id": "the_favor",
+    "name": "The Favor",
+    "year": 1994,
+    "wiki": "The Favor (1994 film)",
+    "worldwideM": 3.1
+  },
+  {
+    "id": "interview_with_the_vampire",
+    "name": "Interview with the Vampire",
+    "year": 1994,
+    "wiki": "Interview with the Vampire (film)",
+    "worldwideM": 223.7
+  },
+  {
+    "id": "legends_of_the_fall",
+    "name": "Legends of the Fall",
+    "year": 1994,
+    "wiki": "Legends of the Fall",
+    "worldwideM": 161
+  },
+  {
+    "id": "se7en",
+    "name": "Se7en",
+    "year": 1995,
+    "wiki": "Se7en",
+    "worldwideM": 329.9
+  },
+  {
+    "id": "12_monkeys",
+    "name": "12 Monkeys",
+    "year": 1995,
+    "wiki": "12 Monkeys",
+    "worldwideM": 168.8
+  },
+  {
+    "id": "sleepers",
+    "name": "Sleepers",
+    "year": 1996,
+    "wiki": "Sleepers (1996 film)",
+    "worldwideM": 165.6
+  },
+  {
+    "id": "the_devils_own",
+    "name": "The Devil's Own",
+    "year": 1997,
+    "wiki": "The Devil's Own",
+    "worldwideM": 140.9
+  },
+  {
+    "id": "seven_years_in_tibet",
+    "name": "Seven Years in Tibet",
+    "year": 1997,
+    "wiki": "Seven Years in Tibet (1997 film)",
+    "worldwideM": 131.4
+  },
+  {
+    "id": "meet_joe_black",
+    "name": "Meet Joe Black",
+    "year": 1998,
+    "wiki": "Meet Joe Black",
+    "worldwideM": 142.9
+  },
+  {
+    "id": "being_john_malkovich",
+    "name": "Being John Malkovich",
+    "year": 1999,
+    "wiki": "Being John Malkovich",
+    "worldwideM": 32.4
+  },
+  {
+    "id": "fight_club",
+    "name": "Fight Club",
+    "year": 1999,
+    "wiki": "Fight Club",
+    "worldwideM": 100.8
+  },
+  {
+    "id": "snatch",
+    "name": "Snatch",
+    "year": 2000,
+    "wiki": "Snatch (film)",
+    "worldwideM": 83.6
+  },
+  {
+    "id": "the_mexican",
+    "name": "The Mexican",
+    "year": 2001,
+    "wiki": "The Mexican",
+    "worldwideM": 145.2
+  },
+  {
+    "id": "spy_game",
+    "name": "Spy Game",
+    "year": 2001,
+    "wiki": "Spy Game",
+    "worldwideM": 143
+  },
+  {
+    "id": "oceans_eleven",
+    "name": "Ocean's Eleven",
+    "year": 2001,
+    "wiki": "Ocean's Eleven",
+    "worldwideM": 450.7
+  },
+  {
+    "id": "full_frontal",
+    "name": "Full Frontal",
+    "year": 2002,
+    "wiki": "Full Frontal (film)",
+    "worldwideM": 3.4
+  },
+  {
+    "id": "confessions_of_a_dangerous_mind",
+    "name": "Confessions of a Dangerous Mind",
+    "year": 2002,
+    "wiki": "Confessions of a Dangerous Mind (film)",
+    "worldwideM": 33
+  },
+  {
+    "id": "sinbad_legend_of_the_seven_seas",
+    "name": "Sinbad: Legend of the Seven Seas",
+    "year": 2003,
+    "wiki": "Sinbad: Legend of the Seven Seas",
+    "worldwideM": 80.8
+  },
+  {
+    "id": "troy",
+    "name": "Troy",
+    "year": 2004,
+    "wiki": "Troy (film)",
+    "worldwideM": 497.4
+  },
+  {
+    "id": "oceans_twelve",
+    "name": "Ocean's Twelve",
+    "year": 2004,
+    "wiki": "Ocean's Twelve",
+    "worldwideM": 363
+  },
+  {
+    "id": "mr_and_mrs_smith",
+    "name": "Mr. & Mrs. Smith",
+    "year": 2005,
+    "wiki": "Mr. & Mrs. Smith (2005 film)",
+    "worldwideM": 486.1
+  },
+  {
+    "id": "babel",
+    "name": "Babel",
+    "year": 2006,
+    "wiki": "Babel (film)",
+    "worldwideM": 135
+  },
+  {
+    "id": "oceans_thirteen",
+    "name": "Ocean's Thirteen",
+    "year": 2007,
+    "wiki": "Ocean's Thirteen",
+    "worldwideM": 311.7
+  },
+  {
+    "id": "the_assassination_of_jesse_james_by_the_coward_robert_ford",
+    "name": "The Assassination of Jesse James by the Coward Robert Ford",
+    "year": 2007,
+    "wiki": "The Assassination of Jesse James by the Coward Robert Ford",
+    "worldwideM": 15.3
+  },
+  {
+    "id": "burn_after_reading",
+    "name": "Burn After Reading",
+    "year": 2008,
+    "wiki": "Burn After Reading",
+    "worldwideM": 168.2
+  },
+  {
+    "id": "the_curious_case_of_benjamin_button",
+    "name": "The Curious Case of Benjamin Button",
+    "year": 2008,
+    "wiki": "The Curious Case of Benjamin Button (film)",
+    "worldwideM": 336
+  },
+  {
+    "id": "inglourious_basterds",
+    "name": "Inglourious Basterds",
+    "year": 2009,
+    "wiki": "Inglourious Basterds",
+    "worldwideM": 321
+  },
+  {
+    "id": "megamind",
+    "name": "Megamind",
+    "year": 2010,
+    "wiki": "Megamind",
+    "worldwideM": 321.9
+  },
+  {
+    "id": "the_tree_of_life",
+    "name": "The Tree of Life",
+    "year": 2011,
+    "wiki": "The Tree of Life (film)",
+    "worldwideM": 61.7
+  },
+  {
+    "id": "moneyball",
+    "name": "Moneyball",
+    "year": 2011,
+    "wiki": "Moneyball (film)",
+    "worldwideM": 111.2
+  },
+  {
+    "id": "happy_feet_two",
+    "name": "Happy Feet Two",
+    "year": 2011,
+    "wiki": "Happy Feet Two",
+    "worldwideM": 158
+  },
+  {
+    "id": "killing_them_softly",
+    "name": "Killing Them Softly",
+    "year": 2012,
+    "wiki": "Killing Them Softly",
+    "worldwideM": 39.2
+  },
+  {
+    "id": "world_war_z",
+    "name": "World War Z",
+    "year": 2013,
+    "wiki": "World War Z (film)",
+    "worldwideM": 540
+  },
+  {
+    "id": "12_years_a_slave",
+    "name": "12 Years a Slave",
+    "year": 2013,
+    "wiki": "12 Years a Slave (film)",
+    "worldwideM": 188
+  },
+  {
+    "id": "the_counselor",
+    "name": "The Counselor",
+    "year": 2013,
+    "wiki": "The Counselor",
+    "worldwideM": 71
+  },
+  {
+    "id": "fury",
+    "name": "Fury",
+    "year": 2014,
+    "wiki": "Fury (2014 film)",
+    "worldwideM": 210.2
+  },
+  {
+    "id": "by_the_sea",
+    "name": "By the Sea",
+    "year": 2015,
+    "wiki": "By the Sea (2015 film)",
+    "worldwideM": 3.7
+  },
+  {
+    "id": "hitting_the_apex",
+    "name": "Hitting the Apex",
+    "year": 2015,
+    "wiki": "Hitting the Apex",
+    "worldwideM": 0.25
+  },
+  {
+    "id": "the_big_short",
+    "name": "The Big Short",
+    "year": 2015,
+    "wiki": "The Big Short (film)",
+    "worldwideM": 132.6
+  },
+  {
+    "id": "voyage_of_time",
+    "name": "Voyage of Time",
+    "year": 2016,
+    "wiki": "Voyage of Time",
+    "worldwideM": 0.3
+  },
+  {
+    "id": "allied",
+    "name": "Allied",
+    "year": 2016,
+    "wiki": "Allied (film)",
+    "worldwideM": 119.3
+  },
+  {
+    "id": "deadpool_2",
+    "name": "Deadpool 2",
+    "year": 2018,
+    "wiki": "Deadpool 2",
+    "worldwideM": 786.4
+  },
+  {
+    "id": "once_upon_a_time_in_hollywood",
+    "name": "Once Upon a Time in Hollywood",
+    "year": 2019,
+    "wiki": "Once Upon a Time in Hollywood",
+    "worldwideM": 379.2
+  },
+  {
+    "id": "ad_astra",
+    "name": "Ad Astra",
+    "year": 2019,
+    "wiki": "Ad Astra (film)",
+    "worldwideM": 135.2
+  },
+  {
+    "id": "the_lost_city",
+    "name": "The Lost City",
+    "year": 2022,
+    "wiki": "The Lost City (2022 film)",
+    "worldwideM": 191.6
+  },
+  {
+    "id": "bullet_train",
+    "name": "Bullet Train",
+    "year": 2022,
+    "wiki": "Bullet Train (film)",
+    "worldwideM": 238.5
+  },
+  {
+    "id": "babylon",
+    "name": "Babylon",
+    "year": 2022,
+    "wiki": "Babylon (2022 film)",
+    "worldwideM": 64.3
+  },
+  {
+    "id": "if",
+    "name": "IF",
+    "year": 2024,
+    "wiki": "IF (film)",
+    "worldwideM": 190.3
+  },
+  {
+    "id": "f1",
+    "name": "F1",
+    "year": 2025,
+    "wiki": "F1 (film)",
+    "worldwideM": 634.1
+  },
+  {
+    "id": "heart_of_the_beast",
+    "name": "Heart of the Beast",
+    "year": 2026,
+    "wiki": "Heart of the Beast (film)",
+    "worldwideM": 195.4
+  },
+  {
+    "id": "the_further_mis_adventures_of_cliff_booth",
+    "name": "The Further Mis-Adventures of Cliff Booth",
+    "year": 2026,
+    "wiki": "The Adventures of Cliff Booth",
+    "worldwideM": 9.9
+  }
+]

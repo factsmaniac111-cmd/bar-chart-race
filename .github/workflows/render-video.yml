@@ -10,7 +10,7 @@ on:
       total_frames:
         description: "Total frames in the video"
         required: true
-        default: "10260"
+        default: "16980"
       chunks:
         description: "Number of parallel runners (must match matrix count)"
         required: true

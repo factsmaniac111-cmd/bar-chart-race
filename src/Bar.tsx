@@ -269,7 +269,7 @@ export const Bar: React.FC<BarProps> = React.memo(({
             }}
           >
             <Img
-              src={staticFile(avatar || `rdj_movies/${id}.jpg`)}
+              src={staticFile(avatar || `brad_pitt_movies/${id}.jpg`)}
               alt={name}
               style={{
                 width: '100%',
