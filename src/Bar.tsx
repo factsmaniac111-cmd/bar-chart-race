@@ -12,6 +12,7 @@ export interface BarProps {
   country?: string;
   color: string;
   avatar?: string;
+  teamLogo?: string;
   value?: number;
   width: number;
   translateY: number;
@@ -54,6 +55,7 @@ export const Bar: React.FC<BarProps> = React.memo(({
   country,
   color = '#2563eb',
   avatar,
+  teamLogo,
   value = 0,
   width,
   translateY,
@@ -169,8 +171,35 @@ export const Bar: React.FC<BarProps> = React.memo(({
             transform: 'translateZ(0)',
           }}
         >
-          {/* 1. IMDb Rating (star + score directly before movie name; replaces year/flag) */}
-          {rating ? (
+          {/* 1. Optional Team Logo (transparent directly on bar, no white background) */}
+          {teamLogo ? (
+            <div
+              style={{
+                width: `${Math.round(height * 0.72)}px`,
+                height: `${Math.round(height * 0.72)}px`,
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                padding: 0,
+                boxSizing: 'border-box',
+                flexShrink: 0,
+                marginRight: '2px',
+              }}
+            >
+              <Img
+                src={staticFile(teamLogo)}
+                alt={`${name} team logo`}
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'contain',
+                  display: 'block',
+                  filter:
+                    'drop-shadow(0 0 1.5px rgba(255, 255, 255, 0.95)) drop-shadow(0 0 1.5px rgba(255, 255, 255, 0.95)) drop-shadow(0 2px 5px rgba(0, 0, 0, 0.45))',
+                }}
+              />
+            </div>
+          ) : rating ? (
             <div
               style={{
                 display: 'inline-flex',

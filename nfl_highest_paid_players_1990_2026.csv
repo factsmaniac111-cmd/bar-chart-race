@@ -1,0 +1,1308 @@
+year,rank,id,name,pos,team,team_full,aav_millions
+1990,1,joe_montana,"Joe Montana",QB,SF,"San Francisco 49ers",3.08
+1990,2,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.05
+1990,3,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",2.66
+1990,4,warren_moon,"Warren Moon",QB,HOU,"Houston Oilers",2.33
+1990,5,john_elway,"John Elway",QB,DEN,"Denver Broncos",2.28
+1990,6,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.16
+1990,7,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",2.15
+1990,8,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",1.99
+1990,9,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.81
+1990,10,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.72
+1990,11,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",1.71
+1990,12,reggie_white,"Reggie White",DE,PHI,"Philadelphia Eagles",1.66
+1991,1,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",4.27
+1991,2,joe_montana,"Joe Montana",QB,SF,"San Francisco 49ers",3.17
+1991,3,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.14
+1991,4,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",2.73
+1991,5,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",2.42
+1991,6,warren_moon,"Warren Moon",QB,HOU,"Houston Oilers",2.38
+1991,7,john_elway,"John Elway",QB,DEN,"Denver Broncos",2.34
+1991,8,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.21
+1991,9,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.04
+1991,10,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.86
+1991,11,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.76
+1991,12,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",1.75
+1991,13,reggie_white,"Reggie White",DE,PHI,"Philadelphia Eagles",1.71
+1992,1,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",4.35
+1992,2,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.54
+1992,3,joe_montana,"Joe Montana",QB,SF,"San Francisco 49ers",3.25
+1992,4,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",2.80
+1992,5,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",2.60
+1992,6,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",2.50
+1992,7,warren_moon,"Warren Moon",QB,HOU,"Houston Oilers",2.44
+1992,8,john_elway,"John Elway",QB,DEN,"Denver Broncos",2.40
+1992,9,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.27
+1992,10,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+1992,11,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.90
+1992,12,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.80
+1992,13,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",1.80
+1992,14,reggie_white,"Reggie White",DE,PHI,"Philadelphia Eagles",1.75
+1993,1,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",5.79
+1993,2,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",4.96
+1993,3,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",4.43
+1993,4,john_elway,"John Elway",QB,DEN,"Denver Broncos",4.18
+1993,5,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",3.95
+1993,6,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.61
+1993,7,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.25
+1993,8,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",3.24
+1993,9,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",3.13
+1993,10,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",2.94
+1993,11,warren_moon,"Warren Moon",QB,HOU,"Houston Oilers",2.50
+1993,12,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+1993,13,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+1993,14,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+1993,15,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+1994,1,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",5.88
+1994,2,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",5.08
+1994,3,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",4.51
+1994,4,john_elway,"John Elway",QB,DEN,"Denver Broncos",4.28
+1994,5,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",4.09
+1994,6,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.01
+1994,7,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",3.90
+1994,8,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.68
+1994,9,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",3.60
+1994,10,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+1994,11,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",3.32
+1994,12,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",3.21
+1994,13,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.02
+1994,14,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+1994,15,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+1994,16,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+1994,17,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+1995,1,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",5.96
+1995,2,drew_bledsoe,"Drew Bledsoe",QB,NE,"New England Patriots",5.56
+1995,3,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",5.21
+1995,4,deion_sanders,"Deion Sanders",CB,DAL,"Dallas Cowboys",4.67
+1995,5,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",4.60
+1995,6,john_elway,"John Elway",QB,DEN,"Denver Broncos",4.39
+1995,7,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",4.20
+1995,8,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.07
+1995,9,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.00
+1995,10,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.74
+1995,11,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",3.69
+1995,12,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",3.40
+1995,13,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+1995,14,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",3.30
+1995,15,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+1995,16,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+1995,17,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+1995,18,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+1995,19,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+1996,1,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",6.05
+1996,2,drew_bledsoe,"Drew Bledsoe",QB,NE,"New England Patriots",5.64
+1996,3,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",5.59
+1996,4,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.38
+1996,5,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",5.35
+1996,6,deion_sanders,"Deion Sanders",CB,DAL,"Dallas Cowboys",4.75
+1996,7,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.55
+1996,8,john_elway,"John Elway",QB,DEN,"Denver Broncos",4.50
+1996,9,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",4.30
+1996,10,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.13
+1996,11,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+1996,12,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",3.80
+1996,13,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+1996,14,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+1996,15,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+1996,16,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+1996,17,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+1996,18,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+1996,19,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+1997,1,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.10
+1997,2,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",6.26
+1997,3,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",6.14
+1997,4,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",5.76
+1997,5,drew_bledsoe,"Drew Bledsoe",QB,NE,"New England Patriots",5.73
+1997,6,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",5.70
+1997,7,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.59
+1997,8,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.52
+1997,9,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.04
+1997,10,deion_sanders,"Deion Sanders",CB,DAL,"Dallas Cowboys",4.84
+1997,11,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.63
+1997,12,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.19
+1997,13,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+1997,14,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+1997,15,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+1997,16,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+1997,17,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+1997,18,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+1997,19,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+1997,20,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+1998,1,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.29
+1998,2,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",7.20
+1998,3,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",6.41
+1998,4,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",6.25
+1998,5,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",5.87
+1998,6,drew_bledsoe,"Drew Bledsoe",QB,NE,"New England Patriots",5.81
+1998,7,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",5.80
+1998,8,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+1998,9,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.65
+1998,10,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+1998,11,deion_sanders,"Deion Sanders",CB,DAL,"Dallas Cowboys",4.93
+1998,12,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.72
+1998,13,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+1998,14,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+1998,15,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+1998,16,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+1998,17,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+1998,18,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+1998,19,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+1998,20,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+1998,21,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+1999,1,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.24
+1999,2,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+1999,3,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",7.31
+1999,4,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.25
+1999,5,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",6.57
+1999,6,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",5.97
+1999,7,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",5.91
+1999,8,drew_bledsoe,"Drew Bledsoe",QB,NE,"New England Patriots",5.90
+1999,9,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+1999,10,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+1999,11,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+1999,12,deion_sanders,"Deion Sanders",CB,DAL,"Dallas Cowboys",5.00
+1999,13,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.81
+1999,14,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+1999,15,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+1999,16,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+1999,17,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+1999,18,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+1999,19,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+1999,20,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+1999,21,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+1999,22,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2000,1,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2000,2,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2000,3,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2000,4,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",7.41
+2000,5,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.34
+2000,6,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",6.75
+2000,7,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.23
+2000,8,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.08
+2000,9,drew_bledsoe,"Drew Bledsoe",QB,NE,"New England Patriots",6.00
+2000,10,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2000,11,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2000,12,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2000,13,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2000,14,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2000,15,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2000,16,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2000,17,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2000,18,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2000,19,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2000,20,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2000,21,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2000,22,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2000,23,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2001,1,drew_bledsoe,"Drew Bledsoe",QB,NE,"New England Patriots",10.30
+2001,2,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2001,3,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",9.27
+2001,4,randy_moss,"Randy Moss",WR,MIN,"Minnesota Vikings",8.73
+2001,5,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2001,6,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",7.52
+2001,7,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2001,8,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.43
+2001,9,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.38
+2001,10,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2001,11,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2001,12,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2001,13,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2001,14,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2001,15,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2001,16,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2001,17,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2001,18,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2001,19,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2001,20,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2001,21,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2001,22,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2001,23,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2001,24,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2002,1,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2002,2,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2002,3,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",9.41
+2002,4,randy_moss,"Randy Moss",WR,MIN,"Minnesota Vikings",8.95
+2002,5,donovan_mcnabb,"Donovan McNabb",QB,PHI,"Philadelphia Eagles",8.91
+2002,6,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2002,7,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",7.63
+2002,8,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.53
+2002,9,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2002,10,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.54
+2002,11,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2002,12,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2002,13,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2002,14,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2002,15,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2002,16,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2002,17,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2002,18,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2002,19,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2002,20,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2002,21,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2002,22,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2002,23,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2002,24,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2002,25,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2003,1,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2003,2,daunte_culpepper,"Daunte Culpepper",QB,MIN,"Minnesota Vikings",9.67
+2003,3,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2003,4,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",9.55
+2003,5,randy_moss,"Randy Moss",WR,MIN,"Minnesota Vikings",9.17
+2003,6,donovan_mcnabb,"Donovan McNabb",QB,PHI,"Philadelphia Eagles",9.01
+2003,7,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2003,8,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",7.72
+2003,9,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.62
+2003,10,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2003,11,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2003,12,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2003,13,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2003,14,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2003,15,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2003,16,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2003,17,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2003,18,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2003,19,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2003,20,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2003,21,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2003,22,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2003,23,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2003,24,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2003,25,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2003,26,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2004,1,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",13.21
+2004,2,michael_vick,"Michael Vick",QB,ATL,"Atlanta Falcons",12.33
+2004,3,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2004,4,daunte_culpepper,"Daunte Culpepper",QB,MIN,"Minnesota Vikings",9.93
+2004,5,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",9.69
+2004,6,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2004,7,randy_moss,"Randy Moss",WR,MIN,"Minnesota Vikings",9.38
+2004,8,donovan_mcnabb,"Donovan McNabb",QB,PHI,"Philadelphia Eagles",9.11
+2004,9,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2004,10,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.71
+2004,11,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2004,12,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2004,13,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2004,14,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2004,15,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2004,16,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2004,17,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2004,18,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2004,19,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2004,20,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2004,21,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2004,22,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2004,23,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2004,24,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2004,25,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2004,26,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2004,27,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2005,1,carson_palmer,"Carson Palmer",QB,CIN,"Cincinnati Bengals",15.06
+2005,2,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",13.46
+2005,3,michael_vick,"Michael Vick",QB,ATL,"Atlanta Falcons",12.65
+2005,4,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2005,5,daunte_culpepper,"Daunte Culpepper",QB,MIN,"Minnesota Vikings",10.20
+2005,6,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",9.83
+2005,7,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2005,8,randy_moss,"Randy Moss",WR,OAK,"Oakland Raiders",9.38
+2005,9,tom_brady,"Tom Brady",QB,NE,"New England Patriots",9.28
+2005,10,donovan_mcnabb,"Donovan McNabb",QB,PHI,"Philadelphia Eagles",9.20
+2005,11,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2005,12,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2005,13,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2005,14,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2005,15,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2005,16,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2005,17,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2005,18,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2005,19,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2005,20,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2005,21,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2005,22,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2005,23,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2005,24,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2005,25,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2005,26,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2005,27,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2005,28,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2005,29,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2006,1,carson_palmer,"Carson Palmer",QB,CIN,"Cincinnati Bengals",15.29
+2006,2,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",13.71
+2006,3,michael_vick,"Michael Vick",QB,ATL,"Atlanta Falcons",13.00
+2006,4,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2006,5,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2006,6,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",10.00
+2006,7,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2006,8,tom_brady,"Tom Brady",QB,NE,"New England Patriots",9.46
+2006,9,randy_moss,"Randy Moss",WR,OAK,"Oakland Raiders",9.38
+2006,10,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",9.32
+2006,11,donovan_mcnabb,"Donovan McNabb",QB,PHI,"Philadelphia Eagles",9.30
+2006,12,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2006,13,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2006,14,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2006,15,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2006,16,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2006,17,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2006,18,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2006,19,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2006,20,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2006,21,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2006,22,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2006,23,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2006,24,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2006,25,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2006,26,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2006,27,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2006,28,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2006,29,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2006,30,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2007,1,carson_palmer,"Carson Palmer",QB,CIN,"Cincinnati Bengals",15.52
+2007,2,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",13.96
+2007,3,michael_vick,"Michael Vick",QB,ATL,"Atlanta Falcons",13.00
+2007,4,brett_favre,"Brett Favre",QB,GB,"Green Bay Packers",11.00
+2007,5,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2007,6,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2007,7,tom_brady,"Tom Brady",QB,NE,"New England Patriots",9.63
+2007,8,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2007,9,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",9.46
+2007,10,donovan_mcnabb,"Donovan McNabb",QB,PHI,"Philadelphia Eagles",9.39
+2007,11,randy_moss,"Randy Moss",WR,OAK,"Oakland Raiders",9.38
+2007,12,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2007,13,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2007,14,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2007,15,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2007,16,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2007,17,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2007,18,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2007,19,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2007,20,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2007,21,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2007,22,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2007,23,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2007,24,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2007,25,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2007,26,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2007,27,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2007,28,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2007,29,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2007,30,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2008,1,carson_palmer,"Carson Palmer",QB,CIN,"Cincinnati Bengals",15.74
+2008,2,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",14.17
+2008,3,michael_vick,"Michael Vick",QB,ATL,"Atlanta Falcons",13.00
+2008,4,brett_favre,"Brett Favre",QB,NYJ,"New York Jets",12.00
+2008,5,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",11.91
+2008,6,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2008,7,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2008,8,tom_brady,"Tom Brady",QB,NE,"New England Patriots",9.80
+2008,9,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",9.60
+2008,10,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2008,11,donovan_mcnabb,"Donovan McNabb",QB,PHI,"Philadelphia Eagles",9.49
+2008,12,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2008,13,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2008,14,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2008,15,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2008,16,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2008,17,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2008,18,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2008,19,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2008,20,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2008,21,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2008,22,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2008,23,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2008,24,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2008,25,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2008,26,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2008,27,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2008,28,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2008,29,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2008,30,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2008,31,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2009,1,carson_palmer,"Carson Palmer",QB,CIN,"Cincinnati Bengals",15.97
+2009,2,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",15.36
+2009,3,philip_rivers,"Philip Rivers",QB,SD,"San Diego Chargers",14.44
+2009,4,eli_manning,"Eli Manning",QB,NYG,"New York Giants",14.27
+2009,5,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",13.85
+2009,6,michael_vick,"Michael Vick",QB,ATL,"Atlanta Falcons",13.00
+2009,7,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.09
+2009,8,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",12.06
+2009,9,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2009,10,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2009,11,tom_brady,"Tom Brady",QB,NE,"New England Patriots",10.00
+2009,12,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",9.83
+2009,13,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",9.74
+2009,14,donovan_mcnabb,"Donovan McNabb",QB,PHI,"Philadelphia Eagles",9.58
+2009,15,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2009,16,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2009,17,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2009,18,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2009,19,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2009,20,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2009,21,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2009,22,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2009,23,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2009,24,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2009,25,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2009,26,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2009,27,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2009,28,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2009,29,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2009,30,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2009,31,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2009,32,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2009,33,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2009,34,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2009,35,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2010,1,tom_brady,"Tom Brady",QB,NE,"New England Patriots",17.07
+2010,2,carson_palmer,"Carson Palmer",QB,CIN,"Cincinnati Bengals",16.17
+2010,3,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",15.80
+2010,4,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2010,5,philip_rivers,"Philip Rivers",QB,SD,"San Diego Chargers",14.66
+2010,6,eli_manning,"Eli Manning",QB,NYG,"New York Giants",14.48
+2010,7,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2010,8,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",13.09
+2010,9,michael_vick,"Michael Vick",QB,ATL,"Atlanta Falcons",13.00
+2010,10,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2010,11,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",12.20
+2010,12,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2010,13,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2010,14,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",10.07
+2010,15,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",9.88
+2010,16,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2010,17,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2010,18,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2010,19,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2010,20,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2010,21,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2010,22,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2010,23,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2010,24,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2010,25,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2010,26,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2010,27,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2010,28,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2010,29,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2010,30,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2010,31,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2010,32,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2010,33,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2010,34,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2010,35,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2010,36,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2011,1,peyton_manning,"Peyton Manning",QB,IND,"Indianapolis Colts",18.00
+2011,2,tom_brady,"Tom Brady",QB,NE,"New England Patriots",17.52
+2011,3,carson_palmer,"Carson Palmer",QB,OAK,"Oakland Raiders",16.17
+2011,4,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2011,5,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",15.17
+2011,6,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",15.11
+2011,7,philip_rivers,"Philip Rivers",QB,SD,"San Diego Chargers",14.87
+2011,8,eli_manning,"Eli Manning",QB,NYG,"New York Giants",14.70
+2011,9,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2011,10,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",13.41
+2011,11,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2011,12,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",12.35
+2011,13,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",10.32
+2011,14,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2011,15,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2011,16,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",10.00
+2011,17,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2011,18,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2011,19,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2011,20,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2011,21,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2011,22,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2011,23,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2011,24,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2011,25,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2011,26,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2011,27,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2011,28,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2011,29,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2011,30,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2011,31,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2011,32,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2011,33,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2011,34,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2011,35,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2011,36,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2011,37,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2012,1,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",18.64
+2012,2,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",18.00
+2012,3,tom_brady,"Tom Brady",QB,NE,"New England Patriots",18.00
+2012,4,carson_palmer,"Carson Palmer",QB,OAK,"Oakland Raiders",16.17
+2012,5,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2012,6,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",15.57
+2012,7,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",15.49
+2012,8,philip_rivers,"Philip Rivers",QB,SD,"San Diego Chargers",15.09
+2012,9,eli_manning,"Eli Manning",QB,NYG,"New York Giants",14.91
+2012,10,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2012,11,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",13.74
+2012,12,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",12.50
+2012,13,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2012,14,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",10.58
+2012,15,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2012,16,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2012,17,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2012,18,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2012,19,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2012,20,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2012,21,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2012,22,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2012,23,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2012,24,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2012,25,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2012,26,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2012,27,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2012,28,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2012,29,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2012,30,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2012,31,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2012,32,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2012,33,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2012,34,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2012,35,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2012,36,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2012,37,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2013,1,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",20.44
+2013,2,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",19.38
+2013,3,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",19.11
+2013,4,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",19.11
+2013,5,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",18.35
+2013,6,tom_brady,"Tom Brady",QB,NE,"New England Patriots",18.00
+2013,7,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",16.67
+2013,8,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",16.42
+2013,9,carson_palmer,"Carson Palmer",QB,OAK,"Oakland Raiders",16.17
+2013,10,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2013,11,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",15.87
+2013,12,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2013,13,philip_rivers,"Philip Rivers",QB,SD,"San Diego Chargers",15.31
+2013,14,eli_manning,"Eli Manning",QB,NYG,"New York Giants",15.13
+2013,15,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2013,16,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2013,17,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",12.65
+2013,18,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2013,19,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2013,20,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2013,21,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2013,22,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2013,23,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2013,24,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2013,25,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2013,26,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2013,27,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2013,28,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2013,29,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2013,30,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2013,31,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2013,32,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2013,33,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2013,34,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2013,35,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2013,36,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2013,37,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2013,38,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2013,39,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2013,40,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2013,41,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2014,1,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",20.82
+2014,2,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",19.74
+2014,3,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",19.61
+2014,4,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",19.57
+2014,5,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",18.80
+2014,6,tom_brady,"Tom Brady",QB,NE,"New England Patriots",18.00
+2014,7,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",17.23
+2014,8,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",17.09
+2014,9,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",16.83
+2014,10,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2014,11,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.17
+2014,12,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2014,13,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2014,14,philip_rivers,"Philip Rivers",QB,SD,"San Diego Chargers",15.50
+2014,15,eli_manning,"Eli Manning",QB,NYG,"New York Giants",15.33
+2014,16,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2014,17,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2014,18,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",12.75
+2014,19,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2014,20,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2014,21,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2014,22,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2014,23,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2014,24,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2014,25,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2014,26,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2014,27,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2014,28,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2014,29,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2014,30,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2014,31,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2014,32,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2014,33,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2014,34,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2014,35,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2014,36,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2014,37,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2014,38,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2014,39,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2014,40,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2014,41,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2014,42,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2015,1,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",21.21
+2015,2,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",20.41
+2015,3,russell_wilson,"Russell Wilson",QB,SEA,"Seattle Seahawks",20.35
+2015,4,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",20.11
+2015,5,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",20.10
+2015,6,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",20.00
+2015,7,eli_manning,"Eli Manning",QB,NYG,"New York Giants",19.55
+2015,8,philip_rivers,"Philip Rivers",QB,LAC,"Los Angeles Chargers",19.39
+2015,9,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",19.34
+2015,10,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2015,11,tom_brady,"Tom Brady",QB,NE,"New England Patriots",18.00
+2015,12,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",17.68
+2015,13,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",17.51
+2015,14,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",17.24
+2015,15,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2015,16,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.17
+2015,17,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2015,18,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2015,19,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2015,20,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2015,21,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2015,22,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2015,23,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2015,24,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2015,25,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2015,26,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2015,27,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2015,28,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2015,29,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2015,30,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2015,31,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2015,32,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2015,33,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2015,34,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2015,35,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2015,36,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2015,37,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2015,38,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2015,39,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2015,40,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2015,41,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2015,42,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2015,43,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2015,44,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2016,1,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",23.57
+2016,2,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",23.29
+2016,3,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",21.59
+2016,4,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",21.04
+2016,5,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",20.91
+2016,6,russell_wilson,"Russell Wilson",QB,SEA,"Seattle Seahawks",20.86
+2016,7,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",20.47
+2016,8,eli_manning,"Eli Manning",QB,NYG,"New York Giants",19.91
+2016,9,philip_rivers,"Philip Rivers",QB,LAC,"Los Angeles Chargers",19.75
+2016,10,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",19.70
+2016,11,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2016,12,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2016,13,tom_brady,"Tom Brady",QB,NE,"New England Patriots",18.00
+2016,14,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2016,15,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",17.67
+2016,16,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2016,17,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.17
+2016,18,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2016,19,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2016,20,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2016,21,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2016,22,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2016,23,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2016,24,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2016,25,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2016,26,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2016,27,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2016,28,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2016,29,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2016,30,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2016,31,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2016,32,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2016,33,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2016,34,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2016,35,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2016,36,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2016,37,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2016,38,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2016,39,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2016,40,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2016,41,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2016,42,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2016,43,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2016,44,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2016,45,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2017,1,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",25.09
+2017,2,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",24.25
+2017,3,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",23.90
+2017,4,derek_carr,"Derek Carr",QB,OAK,"Oakland Raiders",23.23
+2017,5,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",22.00
+2017,6,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",21.59
+2017,7,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",21.43
+2017,8,russell_wilson,"Russell Wilson",QB,SEA,"Seattle Seahawks",21.37
+2017,9,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",20.75
+2017,10,eli_manning,"Eli Manning",QB,NYG,"New York Giants",20.28
+2017,11,philip_rivers,"Philip Rivers",QB,LAC,"Los Angeles Chargers",20.11
+2017,12,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.07
+2017,13,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2017,14,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2017,15,tom_brady,"Tom Brady",QB,NE,"New England Patriots",18.00
+2017,16,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2017,17,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2017,18,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2017,19,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2017,20,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2017,21,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2017,22,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2017,23,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2017,24,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2017,25,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2017,26,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2017,27,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2017,28,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2017,29,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2017,30,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2017,31,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2017,32,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2017,33,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2017,34,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2017,35,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2017,36,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2017,37,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2017,38,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2017,39,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2017,40,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2017,41,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2017,42,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2017,43,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2017,44,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2017,45,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2017,46,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2018,1,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",31.12
+2018,2,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",28.02
+2018,3,kirk_cousins,"Kirk Cousins",QB,MIN,"Minnesota Vikings",27.16
+2018,4,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",25.72
+2018,5,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",25.58
+2018,6,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2018,7,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",24.25
+2018,8,derek_carr,"Derek Carr",QB,OAK,"Oakland Raiders",23.67
+2018,9,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2018,10,russell_wilson,"Russell Wilson",QB,SEA,"Seattle Seahawks",21.90
+2018,11,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",21.85
+2018,12,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",20.84
+2018,13,eli_manning,"Eli Manning",QB,NYG,"New York Giants",20.65
+2018,14,philip_rivers,"Philip Rivers",QB,LAC,"Los Angeles Chargers",20.48
+2018,15,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.43
+2018,16,tom_brady,"Tom Brady",QB,NE,"New England Patriots",19.84
+2018,17,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2018,18,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2018,19,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2018,20,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2018,21,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2018,22,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2018,23,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2018,24,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2018,25,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2018,26,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2018,27,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2018,28,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2018,29,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2018,30,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2018,31,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2018,32,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2018,33,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2018,34,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2018,35,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2018,36,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2018,37,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2018,38,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2018,39,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2018,40,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2018,41,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2018,42,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2018,43,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2018,44,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2018,45,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2018,46,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2018,47,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2018,48,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2018,49,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2019,1,russell_wilson,"Russell Wilson",QB,SEA,"Seattle Seahawks",33.22
+2019,2,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",33.11
+2019,3,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",31.90
+2019,4,jared_goff,"Jared Goff",QB,DET,"Detroit Lions",31.27
+2019,5,carson_wentz,"Carson Wentz",QB,PHI,"Philadelphia Eagles",29.74
+2019,6,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",28.72
+2019,7,kirk_cousins,"Kirk Cousins",QB,MIN,"Minnesota Vikings",28.00
+2019,8,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",26.35
+2019,9,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",26.22
+2019,10,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2019,11,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",24.42
+2019,12,derek_carr,"Derek Carr",QB,OAK,"Oakland Raiders",24.11
+2019,13,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2019,14,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",21.37
+2019,15,eli_manning,"Eli Manning",QB,NYG,"New York Giants",21.00
+2019,16,philip_rivers,"Philip Rivers",QB,LAC,"Los Angeles Chargers",20.81
+2019,17,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.76
+2019,18,tom_brady,"Tom Brady",QB,NE,"New England Patriots",20.50
+2019,19,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2019,20,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2019,21,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2019,22,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2019,23,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2019,24,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2019,25,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2019,26,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2019,27,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2019,28,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2019,29,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2019,30,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2019,31,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2019,32,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2019,33,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2019,34,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2019,35,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2019,36,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2019,37,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2019,38,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2019,39,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2019,40,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2019,41,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2019,42,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2019,43,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2019,44,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2019,45,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2019,46,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2019,47,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2019,48,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2019,49,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2019,50,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2019,51,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2020,1,patrick_mahomes,"Patrick Mahomes",QB,KC,"Kansas City Chiefs",41.72
+2020,2,deshaun_watson,"Deshaun Watson",QB,HOU,"Houston Texans",37.70
+2020,3,russell_wilson,"Russell Wilson",QB,SEA,"Seattle Seahawks",34.09
+2020,4,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",34.00
+2020,5,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",32.68
+2020,6,kirk_cousins,"Kirk Cousins",QB,MIN,"Minnesota Vikings",32.01
+2020,7,jared_goff,"Jared Goff",QB,DET,"Detroit Lions",31.85
+2020,8,carson_wentz,"Carson Wentz",QB,PHI,"Philadelphia Eagles",30.49
+2020,9,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",29.42
+2020,10,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",27.00
+2020,11,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",26.86
+2020,12,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",25.00
+2020,13,philip_rivers,"Philip Rivers",QB,IND,"Indianapolis Colts",25.00
+2020,14,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2020,15,derek_carr,"Derek Carr",QB,OAK,"Oakland Raiders",24.55
+2020,16,tom_brady,"Tom Brady",QB,TB,"Tampa Bay Buccaneers",23.70
+2020,17,myles_garrett,"Myles Garrett",DE,CLE,"Cleveland Browns",23.30
+2020,18,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2020,19,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",21.89
+2020,20,eli_manning,"Eli Manning",QB,NYG,"New York Giants",21.00
+2020,21,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.76
+2020,22,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2020,23,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2020,24,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2020,25,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2020,26,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2020,27,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2020,28,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2020,29,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2020,30,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2020,31,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2020,32,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2020,33,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2020,34,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2020,35,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2020,36,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2020,37,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2020,38,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2020,39,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2020,40,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2020,41,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2020,42,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2020,43,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2020,44,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2020,45,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2020,46,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2020,47,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2020,48,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2020,49,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2020,50,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2020,51,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2020,52,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2020,53,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2020,54,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2021,1,patrick_mahomes,"Patrick Mahomes",QB,KC,"Kansas City Chiefs",42.51
+2021,2,josh_allen,"Josh Allen",QB,BUF,"Buffalo Bills",40.10
+2021,3,deshaun_watson,"Deshaun Watson",QB,HOU,"Houston Texans",39.00
+2021,4,dak_prescott,"Dak Prescott",QB,DAL,"Dallas Cowboys",38.10
+2021,5,russell_wilson,"Russell Wilson",QB,SEA,"Seattle Seahawks",35.00
+2021,6,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",34.00
+2021,7,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",33.50
+2021,8,kirk_cousins,"Kirk Cousins",QB,MIN,"Minnesota Vikings",33.00
+2021,9,jared_goff,"Jared Goff",QB,DET,"Detroit Lions",32.44
+2021,10,carson_wentz,"Carson Wentz",QB,PHI,"Philadelphia Eagles",31.23
+2021,11,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",30.00
+2021,12,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",27.50
+2021,13,matthew_stafford,"Matthew Stafford",QB,DET,"Detroit Lions",27.00
+2021,14,derek_carr,"Derek Carr",QB,OAK,"Oakland Raiders",25.00
+2021,15,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",25.00
+2021,16,philip_rivers,"Philip Rivers",QB,IND,"Indianapolis Colts",25.00
+2021,17,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2021,18,tom_brady,"Tom Brady",QB,TB,"Tampa Bay Buccaneers",24.33
+2021,19,myles_garrett,"Myles Garrett",DE,CLE,"Cleveland Browns",23.73
+2021,20,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",22.50
+2021,21,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2021,22,eli_manning,"Eli Manning",QB,NYG,"New York Giants",21.00
+2021,23,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.76
+2021,24,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2021,25,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2021,26,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2021,27,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2021,28,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2021,29,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2021,30,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2021,31,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2021,32,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2021,33,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2021,34,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2021,35,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2021,36,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2021,37,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2021,38,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2021,39,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2021,40,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2021,41,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2021,42,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2021,43,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2021,44,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2021,45,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2021,46,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2021,47,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2021,48,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2021,49,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2021,50,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2021,51,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2021,52,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2021,53,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2021,54,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2021,55,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2021,56,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2022,1,aaron_rodgers,"Aaron Rodgers",QB,GB,"Green Bay Packers",50.27
+2022,2,russell_wilson,"Russell Wilson",QB,DEN,"Denver Broncos",47.48
+2022,3,patrick_mahomes,"Patrick Mahomes",QB,KC,"Kansas City Chiefs",43.30
+2022,4,kyler_murray,"Kyler Murray",QB,ARI,"Arizona Cardinals",42.99
+2022,5,deshaun_watson,"Deshaun Watson",QB,CLE,"Cleveland Browns",42.62
+2022,6,josh_allen,"Josh Allen",QB,BUF,"Buffalo Bills",41.11
+2022,7,derek_carr,"Derek Carr",QB,OAK,"Oakland Raiders",40.50
+2022,8,dak_prescott,"Dak Prescott",QB,DAL,"Dallas Cowboys",39.10
+2022,9,matthew_stafford,"Matthew Stafford",QB,LAR,"Los Angeles Rams",37.97
+2022,10,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",34.00
+2022,11,kirk_cousins,"Kirk Cousins",QB,MIN,"Minnesota Vikings",33.95
+2022,12,jared_goff,"Jared Goff",QB,DET,"Detroit Lions",33.03
+2022,13,carson_wentz,"Carson Wentz",QB,PHI,"Philadelphia Eagles",32.00
+2022,14,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",30.61
+2022,15,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",30.00
+2022,16,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",27.50
+2022,17,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",25.00
+2022,18,philip_rivers,"Philip Rivers",QB,IND,"Indianapolis Colts",25.00
+2022,19,tom_brady,"Tom Brady",QB,TB,"Tampa Bay Buccaneers",25.00
+2022,20,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2022,21,myles_garrett,"Myles Garrett",DE,CLE,"Cleveland Browns",24.17
+2022,22,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2022,23,eli_manning,"Eli Manning",QB,NYG,"New York Giants",21.00
+2022,24,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.76
+2022,25,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2022,26,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2022,27,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2022,28,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2022,29,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2022,30,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2022,31,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2022,32,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2022,33,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2022,34,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2022,35,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2022,36,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2022,37,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2022,38,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2022,39,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2022,40,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2022,41,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2022,42,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2022,43,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2022,44,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2022,45,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2022,46,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2022,47,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2022,48,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2022,49,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2022,50,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2022,51,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2022,52,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2022,53,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2022,54,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2022,55,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2022,56,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2022,57,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2023,1,joe_burrow,"Joe Burrow",QB,CIN,"Cincinnati Bengals",51.33
+2023,2,aaron_rodgers,"Aaron Rodgers",QB,NYJ,"New York Jets",50.27
+2023,3,russell_wilson,"Russell Wilson",QB,DEN,"Denver Broncos",49.00
+2023,4,justin_herbert,"Justin Herbert",QB,LAC,"Los Angeles Chargers",48.63
+2023,5,lamar_jackson,"Lamar Jackson",QB,BAL,"Baltimore Ravens",48.30
+2023,6,jalen_hurts,"Jalen Hurts",QB,PHI,"Philadelphia Eagles",47.33
+2023,7,patrick_mahomes,"Patrick Mahomes",QB,KC,"Kansas City Chiefs",44.09
+2023,8,kyler_murray,"Kyler Murray",QB,ARI,"Arizona Cardinals",43.80
+2023,9,deshaun_watson,"Deshaun Watson",QB,CLE,"Cleveland Browns",43.43
+2023,10,josh_allen,"Josh Allen",QB,BUF,"Buffalo Bills",42.11
+2023,11,derek_carr,"Derek Carr",QB,NO,"New Orleans Saints",40.50
+2023,12,dak_prescott,"Dak Prescott",QB,DAL,"Dallas Cowboys",40.00
+2023,13,matthew_stafford,"Matthew Stafford",QB,LAR,"Los Angeles Rams",38.97
+2023,14,kirk_cousins,"Kirk Cousins",QB,MIN,"Minnesota Vikings",35.00
+2023,15,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",34.00
+2023,16,jared_goff,"Jared Goff",QB,DET,"Detroit Lions",33.50
+2023,17,carson_wentz,"Carson Wentz",QB,PHI,"Philadelphia Eagles",32.00
+2023,18,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",31.67
+2023,19,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",30.00
+2023,20,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",27.50
+2023,21,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",25.00
+2023,22,philip_rivers,"Philip Rivers",QB,IND,"Indianapolis Colts",25.00
+2023,23,tom_brady,"Tom Brady",QB,TB,"Tampa Bay Buccaneers",25.00
+2023,24,myles_garrett,"Myles Garrett",DE,CLE,"Cleveland Browns",24.61
+2023,25,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2023,26,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2023,27,eli_manning,"Eli Manning",QB,NYG,"New York Giants",21.00
+2023,28,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.76
+2023,29,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2023,30,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2023,31,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2023,32,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2023,33,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2023,34,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2023,35,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2023,36,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2023,37,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2023,38,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2023,39,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2023,40,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2023,41,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2023,42,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2023,43,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2023,44,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2023,45,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2023,46,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2023,47,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2023,48,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2023,49,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2023,50,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2023,51,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2023,52,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2023,53,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2023,54,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2023,55,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2023,56,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2023,57,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2023,58,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2023,59,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2023,60,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2023,61,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2024,1,dak_prescott,"Dak Prescott",QB,DAL,"Dallas Cowboys",57.15
+2024,2,joe_burrow,"Joe Burrow",QB,CIN,"Cincinnati Bengals",52.61
+2024,3,trevor_lawrence,"Trevor Lawrence",QB,JAX,"Jacksonville Jaguars",52.38
+2024,4,jordan_love,"Jordan Love",QB,GB,"Green Bay Packers",52.07
+2024,5,jared_goff,"Jared Goff",QB,DET,"Detroit Lions",50.53
+2024,6,tua_tagovailoa,"Tua Tagovailoa",QB,MIA,"Miami Dolphins",50.40
+2024,7,aaron_rodgers,"Aaron Rodgers",QB,NYJ,"New York Jets",50.27
+2024,8,justin_herbert,"Justin Herbert",QB,LAC,"Los Angeles Chargers",49.85
+2024,9,lamar_jackson,"Lamar Jackson",QB,BAL,"Baltimore Ravens",49.52
+2024,10,russell_wilson,"Russell Wilson",QB,DEN,"Denver Broncos",49.00
+2024,11,jalen_hurts,"Jalen Hurts",QB,PHI,"Philadelphia Eagles",48.52
+2024,12,patrick_mahomes,"Patrick Mahomes",QB,KC,"Kansas City Chiefs",45.00
+2024,13,kyler_murray,"Kyler Murray",QB,ARI,"Arizona Cardinals",44.61
+2024,14,deshaun_watson,"Deshaun Watson",QB,CLE,"Cleveland Browns",44.23
+2024,15,kirk_cousins,"Kirk Cousins",QB,ATL,"Atlanta Falcons",43.64
+2024,16,josh_allen,"Josh Allen",QB,BUF,"Buffalo Bills",43.00
+2024,17,derek_carr,"Derek Carr",QB,NO,"New Orleans Saints",40.50
+2024,18,matthew_stafford,"Matthew Stafford",QB,LAR,"Los Angeles Rams",40.00
+2024,19,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",34.00
+2024,20,baker_mayfield,"Baker Mayfield",QB,TB,"Tampa Bay Buccaneers",32.35
+2024,21,carson_wentz,"Carson Wentz",QB,PHI,"Philadelphia Eagles",32.00
+2024,22,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",31.67
+2024,23,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",30.00
+2024,24,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",27.50
+2024,25,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",25.00
+2024,26,myles_garrett,"Myles Garrett",DE,CLE,"Cleveland Browns",25.00
+2024,27,philip_rivers,"Philip Rivers",QB,IND,"Indianapolis Colts",25.00
+2024,28,tom_brady,"Tom Brady",QB,TB,"Tampa Bay Buccaneers",25.00
+2024,29,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2024,30,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2024,31,eli_manning,"Eli Manning",QB,NYG,"New York Giants",21.00
+2024,32,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.76
+2024,33,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2024,34,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2024,35,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2024,36,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2024,37,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2024,38,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2024,39,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2024,40,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2024,41,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2024,42,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2024,43,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2024,44,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2024,45,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2024,46,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2024,47,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2024,48,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2024,49,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2024,50,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2024,51,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2024,52,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2024,53,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2024,54,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2024,55,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2024,56,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2024,57,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2024,58,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2024,59,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2024,60,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2024,61,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2024,62,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2024,63,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2024,64,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2024,65,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2025,1,dak_prescott,"Dak Prescott",QB,DAL,"Dallas Cowboys",58.65
+2025,2,joe_burrow,"Joe Burrow",QB,CIN,"Cincinnati Bengals",53.89
+2025,3,trevor_lawrence,"Trevor Lawrence",QB,JAX,"Jacksonville Jaguars",53.75
+2025,4,josh_allen,"Josh Allen",QB,BUF,"Buffalo Bills",53.49
+2025,5,jordan_love,"Jordan Love",QB,GB,"Green Bay Packers",53.45
+2025,6,patrick_mahomes,"Patrick Mahomes",QB,KC,"Kansas City Chiefs",52.65
+2025,7,jared_goff,"Jared Goff",QB,DET,"Detroit Lions",51.85
+2025,8,tua_tagovailoa,"Tua Tagovailoa",QB,MIA,"Miami Dolphins",51.72
+2025,9,brock_purdy,"Brock Purdy",QB,SF,"San Francisco 49ers",51.20
+2025,10,justin_herbert,"Justin Herbert",QB,LAC,"Los Angeles Chargers",51.08
+2025,11,lamar_jackson,"Lamar Jackson",QB,BAL,"Baltimore Ravens",50.73
+2025,12,aaron_rodgers,"Aaron Rodgers",QB,NYJ,"New York Jets",50.27
+2025,13,jalen_hurts,"Jalen Hurts",QB,PHI,"Philadelphia Eagles",49.71
+2025,14,russell_wilson,"Russell Wilson",QB,DEN,"Denver Broncos",49.00
+2025,15,kyler_murray,"Kyler Murray",QB,ARI,"Arizona Cardinals",45.41
+2025,16,deshaun_watson,"Deshaun Watson",QB,CLE,"Cleveland Browns",45.04
+2025,17,kirk_cousins,"Kirk Cousins",QB,ATL,"Atlanta Falcons",45.00
+2025,18,matthew_stafford,"Matthew Stafford",QB,LAR,"Los Angeles Rams",42.00
+2025,19,derek_carr,"Derek Carr",QB,NO,"New Orleans Saints",40.50
+2025,20,jamarr_chase,"Ja'Marr Chase",WR,CIN,"Cincinnati Bengals",38.95
+2025,21,myles_garrett,"Myles Garrett",DE,CLE,"Cleveland Browns",38.88
+2025,22,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",34.00
+2025,23,baker_mayfield,"Baker Mayfield",QB,TB,"Tampa Bay Buccaneers",33.33
+2025,24,carson_wentz,"Carson Wentz",QB,PHI,"Philadelphia Eagles",32.00
+2025,25,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",31.67
+2025,26,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",30.00
+2025,27,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",27.50
+2025,28,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",25.00
+2025,29,philip_rivers,"Philip Rivers",QB,IND,"Indianapolis Colts",25.00
+2025,30,tom_brady,"Tom Brady",QB,TB,"Tampa Bay Buccaneers",25.00
+2025,31,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2025,32,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2025,33,eli_manning,"Eli Manning",QB,NYG,"New York Giants",21.00
+2025,34,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.76
+2025,35,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2025,36,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2025,37,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2025,38,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2025,39,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2025,40,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2025,41,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2025,42,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2025,43,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2025,44,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2025,45,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2025,46,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2025,47,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2025,48,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2025,49,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2025,50,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2025,51,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2025,52,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2025,53,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2025,54,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2025,55,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2025,56,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2025,57,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2025,58,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2025,59,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2025,60,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2025,61,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2025,62,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2025,63,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2025,64,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2025,65,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2025,66,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2025,67,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85
+2026,1,patrick_mahomes,"Patrick Mahomes",QB,KC,"Kansas City Chiefs",63.10
+2026,2,dak_prescott,"Dak Prescott",QB,DAL,"Dallas Cowboys",60.00
+2026,3,joe_burrow,"Joe Burrow",QB,CIN,"Cincinnati Bengals",55.00
+2026,4,trevor_lawrence,"Trevor Lawrence",QB,JAX,"Jacksonville Jaguars",55.00
+2026,5,jordan_love,"Jordan Love",QB,GB,"Green Bay Packers",55.00
+2026,6,josh_allen,"Josh Allen",QB,BUF,"Buffalo Bills",55.00
+2026,7,baker_mayfield,"Baker Mayfield",QB,TB,"Tampa Bay Buccaneers",55.00
+2026,8,matthew_stafford,"Matthew Stafford",QB,LAR,"Los Angeles Rams",55.00
+2026,9,tua_tagovailoa,"Tua Tagovailoa",QB,MIA,"Miami Dolphins",53.10
+2026,10,jared_goff,"Jared Goff",QB,DET,"Detroit Lions",53.00
+2026,11,brock_purdy,"Brock Purdy",QB,SF,"San Francisco 49ers",53.00
+2026,12,justin_herbert,"Justin Herbert",QB,LAC,"Los Angeles Chargers",52.50
+2026,13,lamar_jackson,"Lamar Jackson",QB,BAL,"Baltimore Ravens",52.00
+2026,14,jalen_hurts,"Jalen Hurts",QB,PHI,"Philadelphia Eagles",51.00
+2026,15,aaron_rodgers,"Aaron Rodgers",QB,NYJ,"New York Jets",50.27
+2026,16,russell_wilson,"Russell Wilson",QB,DEN,"Denver Broncos",49.00
+2026,17,kyler_murray,"Kyler Murray",QB,ARI,"Arizona Cardinals",46.10
+2026,18,deshaun_watson,"Deshaun Watson",QB,CLE,"Cleveland Browns",46.00
+2026,19,kirk_cousins,"Kirk Cousins",QB,ATL,"Atlanta Falcons",45.00
+2026,20,derek_carr,"Derek Carr",QB,NO,"New Orleans Saints",40.50
+2026,21,jamarr_chase,"Ja'Marr Chase",WR,CIN,"Cincinnati Bengals",40.25
+2026,22,myles_garrett,"Myles Garrett",DE,CLE,"Cleveland Browns",40.00
+2026,23,ben_roethlisberger,"Ben Roethlisberger",QB,PIT,"Pittsburgh Steelers",34.00
+2026,24,carson_wentz,"Carson Wentz",QB,PHI,"Philadelphia Eagles",32.00
+2026,25,aaron_donald,"Aaron Donald",DT,LAR,"Los Angeles Rams",31.67
+2026,26,matt_ryan,"Matt Ryan",QB,ATL,"Atlanta Falcons",30.00
+2026,27,jimmy_garoppolo,"Jimmy Garoppolo",QB,SF,"San Francisco 49ers",27.50
+2026,28,drew_brees,"Drew Brees",QB,NO,"New Orleans Saints",25.00
+2026,29,philip_rivers,"Philip Rivers",QB,IND,"Indianapolis Colts",25.00
+2026,30,tom_brady,"Tom Brady",QB,TB,"Tampa Bay Buccaneers",25.00
+2026,31,andrew_luck,"Andrew Luck",QB,IND,"Indianapolis Colts",24.60
+2026,32,joe_flacco,"Joe Flacco",QB,BAL,"Baltimore Ravens",22.13
+2026,33,eli_manning,"Eli Manning",QB,NYG,"New York Giants",21.00
+2026,34,cam_newton,"Cam Newton",QB,CAR,"Carolina Panthers",20.76
+2026,35,peyton_manning,"Peyton Manning",QB,DEN,"Denver Broncos",19.20
+2026,36,jay_cutler,"Jay Cutler",QB,CHI,"Chicago Bears",18.10
+2026,37,tony_romo,"Tony Romo",QB,DAL,"Dallas Cowboys",18.00
+2026,38,carson_palmer,"Carson Palmer",QB,ARI,"Arizona Cardinals",16.50
+2026,39,larry_fitzgerald,"Larry Fitzgerald",WR,ARI,"Arizona Cardinals",16.25
+2026,40,michael_vick,"Michael Vick",QB,PHI,"Philadelphia Eagles",16.00
+2026,41,donovan_mcnabb,"Donovan McNabb",QB,WAS,"Washington Commanders",15.60
+2026,42,albert_haynesworth,"Albert Haynesworth",DT,WAS,"Washington Commanders",14.29
+2026,43,julius_peppers,"Julius Peppers",DE,CHI,"Chicago Bears",14.08
+2026,44,brett_favre,"Brett Favre",QB,MIN,"Minnesota Vikings",12.50
+2026,45,drew_bledsoe,"Drew Bledsoe",QB,BUF,"Buffalo Bills",10.30
+2026,46,daunte_culpepper,"Daunte Culpepper",QB,MIA,"Miami Dolphins",10.20
+2026,47,troy_aikman,"Troy Aikman",QB,DAL,"Dallas Cowboys",9.56
+2026,48,randy_moss,"Randy Moss",WR,NE,"New England Patriots",9.38
+2026,49,deion_sanders,"Deion Sanders",CB,WAS,"Washington Commanders",8.00
+2026,50,steve_mcnair,"Steve McNair",QB,TEN,"Tennessee Titans",7.80
+2026,51,steve_young,"Steve Young",QB,SF,"San Francisco 49ers",7.50
+2026,52,kurt_warner,"Kurt Warner",QB,STL,"St. Louis Rams",6.71
+2026,53,mark_brunell,"Mark Brunell",QB,JAX,"Jacksonville Jaguars",6.20
+2026,54,emmitt_smith,"Emmitt Smith",RB,DAL,"Dallas Cowboys",6.00
+2026,55,dan_marino,"Dan Marino",QB,MIA,"Miami Dolphins",5.80
+2026,56,barry_sanders,"Barry Sanders",RB,DET,"Detroit Lions",5.75
+2026,57,john_elway,"John Elway",QB,DEN,"Denver Broncos",5.20
+2026,58,jerry_rice,"Jerry Rice",WR,SF,"San Francisco 49ers",4.90
+2026,59,reggie_white,"Reggie White",DE,GB,"Green Bay Packers",4.25
+2026,60,warren_moon,"Warren Moon",QB,MIN,"Minnesota Vikings",4.10
+2026,61,jim_kelly,"Jim Kelly",QB,BUF,"Buffalo Bills",3.80
+2026,62,joe_montana,"Joe Montana",QB,KC,"Kansas City Chiefs",3.33
+2026,63,randall_cunningham,"Randall Cunningham",QB,PHI,"Philadelphia Eagles",3.10
+2026,64,bernie_kosar,"Bernie Kosar",QB,CLE,"Cleveland Browns",2.33
+2026,65,boomer_esiason,"Boomer Esiason",QB,CIN,"Cincinnati Bengals",2.10
+2026,66,phil_simms,"Phil Simms",QB,NYG,"New York Giants",1.95
+2026,67,lawrence_taylor,"Lawrence Taylor",LB,NYG,"New York Giants",1.85

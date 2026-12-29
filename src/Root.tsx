@@ -5,11 +5,30 @@ import { LineChartRace } from './line';
 import { LineThumbnail } from './linethumnail';
 import { ChessLineChartRace } from './ChessLineChart';
 import { ChessLineThumbnail } from './ChessLineThumbnail';
+import { NflComposition } from './NflComposition';
+import { NflThumbnail } from './NflThumbnail';
 import { TOTAL_RACE_DURATION_FRAMES, OUTRO_DURATION_IN_FRAMES } from './data';
+import { NFL_DURATION_IN_FRAMES, NFL_FPS } from './nflData';
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="NflBarChartRace"
+        component={NflComposition}
+        durationInFrames={NFL_DURATION_IN_FRAMES}
+        fps={NFL_FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="NflThumbnail"
+        component={NflThumbnail}
+        durationInFrames={1}
+        fps={NFL_FPS}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="ChessLineChartRace"
         component={ChessLineChartRace}

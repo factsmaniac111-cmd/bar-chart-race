@@ -1,0 +1,337 @@
+[
+  {
+    "id": "joe_montana",
+    "name": "Joe Montana",
+    "wiki": "Joe_Montana"
+  },
+  {
+    "id": "jim_kelly",
+    "name": "Jim Kelly",
+    "wiki": "Jim_Kelly"
+  },
+  {
+    "id": "randall_cunningham",
+    "name": "Randall Cunningham",
+    "wiki": "Randall_Cunningham"
+  },
+  {
+    "id": "warren_moon",
+    "name": "Warren Moon",
+    "wiki": "Warren_Moon"
+  },
+  {
+    "id": "john_elway",
+    "name": "John Elway",
+    "wiki": "John_Elway"
+  },
+  {
+    "id": "bernie_kosar",
+    "name": "Bernie Kosar",
+    "wiki": "Bernie_Kosar"
+  },
+  {
+    "id": "dan_marino",
+    "name": "Dan Marino",
+    "wiki": "Dan_Marino"
+  },
+  {
+    "id": "boomer_esiason",
+    "name": "Boomer Esiason",
+    "wiki": "Boomer_Esiason"
+  },
+  {
+    "id": "phil_simms",
+    "name": "Phil Simms",
+    "wiki": "Phil_Simms"
+  },
+  {
+    "id": "lawrence_taylor",
+    "name": "Lawrence Taylor",
+    "wiki": "Lawrence_Taylor"
+  },
+  {
+    "id": "reggie_white",
+    "name": "Reggie White",
+    "wiki": "Reggie_White"
+  },
+  {
+    "id": "jerry_rice",
+    "name": "Jerry Rice",
+    "wiki": "Jerry_Rice"
+  },
+  {
+    "id": "steve_young",
+    "name": "Steve Young",
+    "wiki": "Steve_Young"
+  },
+  {
+    "id": "troy_aikman",
+    "name": "Troy Aikman",
+    "wiki": "Troy_Aikman"
+  },
+  {
+    "id": "deion_sanders",
+    "name": "Deion Sanders",
+    "wiki": "Deion_Sanders"
+  },
+  {
+    "id": "emmitt_smith",
+    "name": "Emmitt Smith",
+    "wiki": "Emmitt_Smith"
+  },
+  {
+    "id": "brett_favre",
+    "name": "Brett Favre",
+    "wiki": "Brett_Favre"
+  },
+  {
+    "id": "drew_bledsoe",
+    "name": "Drew Bledsoe",
+    "wiki": "Drew_Bledsoe"
+  },
+  {
+    "id": "barry_sanders",
+    "name": "Barry Sanders",
+    "wiki": "Barry_Sanders"
+  },
+  {
+    "id": "mark_brunell",
+    "name": "Mark Brunell",
+    "wiki": "Mark_Brunell"
+  },
+  {
+    "id": "steve_mcnair",
+    "name": "Steve McNair",
+    "wiki": "Steve_McNair"
+  },
+  {
+    "id": "randy_moss",
+    "name": "Randy Moss",
+    "wiki": "Randy_Moss"
+  },
+  {
+    "id": "peyton_manning",
+    "name": "Peyton Manning",
+    "wiki": "Peyton_Manning"
+  },
+  {
+    "id": "kurt_warner",
+    "name": "Kurt Warner",
+    "wiki": "Kurt_Warner"
+  },
+  {
+    "id": "donovan_mcnabb",
+    "name": "Donovan McNabb",
+    "wiki": "Donovan_McNabb"
+  },
+  {
+    "id": "daunte_culpepper",
+    "name": "Daunte Culpepper",
+    "wiki": "Daunte_Culpepper"
+  },
+  {
+    "id": "michael_vick",
+    "name": "Michael Vick",
+    "wiki": "Michael_Vick"
+  },
+  {
+    "id": "carson_palmer",
+    "name": "Carson Palmer",
+    "wiki": "Carson_Palmer"
+  },
+  {
+    "id": "tom_brady",
+    "name": "Tom Brady",
+    "wiki": "Tom_Brady"
+  },
+  {
+    "id": "drew_brees",
+    "name": "Drew Brees",
+    "wiki": "Drew_Brees"
+  },
+  {
+    "id": "ben_roethlisberger",
+    "name": "Ben Roethlisberger",
+    "wiki": "Ben_Roethlisberger"
+  },
+  {
+    "id": "eli_manning",
+    "name": "Eli Manning",
+    "wiki": "Eli_Manning"
+  },
+  {
+    "id": "philip_rivers",
+    "name": "Philip Rivers",
+    "wiki": "Philip_Rivers"
+  },
+  {
+    "id": "julius_peppers",
+    "name": "Julius Peppers",
+    "wiki": "Julius_Peppers"
+  },
+  {
+    "id": "albert_haynesworth",
+    "name": "Albert Haynesworth",
+    "wiki": "Albert_Haynesworth"
+  },
+  {
+    "id": "larry_fitzgerald",
+    "name": "Larry Fitzgerald",
+    "wiki": "Larry_Fitzgerald"
+  },
+  {
+    "id": "joe_flacco",
+    "name": "Joe Flacco",
+    "wiki": "Joe_Flacco"
+  },
+  {
+    "id": "aaron_rodgers",
+    "name": "Aaron Rodgers",
+    "wiki": "Aaron_Rodgers"
+  },
+  {
+    "id": "matt_ryan",
+    "name": "Matt Ryan",
+    "wiki": "Matt_Ryan_(American_football)"
+  },
+  {
+    "id": "tony_romo",
+    "name": "Tony Romo",
+    "wiki": "Tony_Romo"
+  },
+  {
+    "id": "jay_cutler",
+    "name": "Jay Cutler",
+    "wiki": "Jay_Cutler"
+  },
+  {
+    "id": "cam_newton",
+    "name": "Cam Newton",
+    "wiki": "Cam_Newton"
+  },
+  {
+    "id": "russell_wilson",
+    "name": "Russell Wilson",
+    "wiki": "Russell_Wilson"
+  },
+  {
+    "id": "andrew_luck",
+    "name": "Andrew Luck",
+    "wiki": "Andrew_Luck"
+  },
+  {
+    "id": "derek_carr",
+    "name": "Derek Carr",
+    "wiki": "Derek_Carr"
+  },
+  {
+    "id": "matthew_stafford",
+    "name": "Matthew Stafford",
+    "wiki": "Matthew_Stafford"
+  },
+  {
+    "id": "jimmy_garoppolo",
+    "name": "Jimmy Garoppolo",
+    "wiki": "Jimmy_Garoppolo"
+  },
+  {
+    "id": "kirk_cousins",
+    "name": "Kirk Cousins",
+    "wiki": "Kirk_Cousins"
+  },
+  {
+    "id": "aaron_donald",
+    "name": "Aaron Donald",
+    "wiki": "Aaron_Donald"
+  },
+  {
+    "id": "jared_goff",
+    "name": "Jared Goff",
+    "wiki": "Jared_Goff"
+  },
+  {
+    "id": "carson_wentz",
+    "name": "Carson Wentz",
+    "wiki": "Carson_Wentz"
+  },
+  {
+    "id": "patrick_mahomes",
+    "name": "Patrick Mahomes",
+    "wiki": "Patrick_Mahomes"
+  },
+  {
+    "id": "deshaun_watson",
+    "name": "Deshaun Watson",
+    "wiki": "Deshaun_Watson"
+  },
+  {
+    "id": "dak_prescott",
+    "name": "Dak Prescott",
+    "wiki": "Dak_Prescott"
+  },
+  {
+    "id": "josh_allen",
+    "name": "Josh Allen",
+    "wiki": "Josh_Allen_(quarterback)"
+  },
+  {
+    "id": "kyler_murray",
+    "name": "Kyler Murray",
+    "wiki": "Kyler_Murray"
+  },
+  {
+    "id": "jalen_hurts",
+    "name": "Jalen Hurts",
+    "wiki": "Jalen_Hurts"
+  },
+  {
+    "id": "lamar_jackson",
+    "name": "Lamar Jackson",
+    "wiki": "Lamar_Jackson"
+  },
+  {
+    "id": "justin_herbert",
+    "name": "Justin Herbert",
+    "wiki": "Justin_Herbert"
+  },
+  {
+    "id": "joe_burrow",
+    "name": "Joe Burrow",
+    "wiki": "Joe_Burrow"
+  },
+  {
+    "id": "trevor_lawrence",
+    "name": "Trevor Lawrence",
+    "wiki": "Trevor_Lawrence"
+  },
+  {
+    "id": "jordan_love",
+    "name": "Jordan Love",
+    "wiki": "Jordan_Love"
+  },
+  {
+    "id": "tua_tagovailoa",
+    "name": "Tua Tagovailoa",
+    "wiki": "Tua_Tagovailoa"
+  },
+  {
+    "id": "brock_purdy",
+    "name": "Brock Purdy",
+    "wiki": "Brock_Purdy"
+  },
+  {
+    "id": "baker_mayfield",
+    "name": "Baker Mayfield",
+    "wiki": "Baker_Mayfield"
+  },
+  {
+    "id": "myles_garrett",
+    "name": "Myles Garrett",
+    "wiki": "Myles_Garrett"
+  },
+  {
+    "id": "jamarr_chase",
+    "name": "Ja'Marr Chase",
+    "wiki": "Ja'Marr_Chase"
+  }
+]
