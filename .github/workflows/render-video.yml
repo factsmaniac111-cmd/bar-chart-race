@@ -19,6 +19,7 @@ on:
 jobs:
   bundle:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -41,7 +42,40 @@ jobs:
           name: remotion-bundle
           path: build
 
-      - name: Render Genius Characters thumbnail (when rendering GeniusCharactersRace)
+  thumbnail:
+    needs: bundle
+    if: ${{ github.event.inputs.composition == 'GeniusCharactersRace' || github.event.inputs.composition == 'NflBarChartRace' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: Cache Remotion browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/remotion
+          key: ${{ runner.os }}-remotion-${{ hashFiles('package-lock.json') }}
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Download prebuilt bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: remotion-bundle
+          path: build
+
+      - name: Render Genius Characters thumbnail
         if: ${{ github.event.inputs.composition == 'GeniusCharactersRace' }}
         run: npx remotion still build GeniusCharactersThumbnail out/genius-characters-thumbnail.png --overwrite
 
@@ -52,7 +86,7 @@ jobs:
           name: genius-characters-thumbnail
           path: out/genius-characters-thumbnail.png
 
-      - name: Render NFL thumbnail (when rendering NflBarChartRace)
+      - name: Render NFL thumbnail
         if: ${{ github.event.inputs.composition == 'NflBarChartRace' }}
         run: npx remotion still build NflThumbnail out/nfl-thumbnail.png --overwrite
 
@@ -66,6 +100,7 @@ jobs:
   render_chunks:
     needs: bundle
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:

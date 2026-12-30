@@ -31,6 +31,7 @@ const THUMB_WIDTHS = [1420, 1290, 1180, 1080, 1000, 930, 860, 810, 760, 710];
 export const GeniusCharactersThumbnail: React.FC = () => {
   const finalStep = geniusRaceData[geniusRaceData.length - 1];
   const top10 = [...finalStep.participants]
+    .map((ch) => (ch.id === 'patrick_jane' ? { ...ch, value: 99 } : ch))
     .sort((a, b) => b.value - a.value)
     .slice(0, MAX_THUMBNAIL_BARS);
 
