@@ -4,13 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       composition:
-        description: "Remotion Composition ID (e.g. NflBarChartRace, BarChartRace, ChessLineChartRace, LineChartRace)"
+        description: "Remotion Composition ID (e.g. GeniusCharactersRace, NflBarChartRace, BarChartRace, ChessLineChartRace, LineChartRace)"
         required: true
-        default: "NflBarChartRace"
+        default: "GeniusCharactersRace"
       total_frames:
         description: "Total frames in the video"
         required: true
-        default: "9060"
+        default: "4500"
       chunks:
         description: "Number of parallel runners (must match matrix count)"
         required: true
@@ -40,6 +40,17 @@ jobs:
         with:
           name: remotion-bundle
           path: build
+
+      - name: Render Genius Characters thumbnail (when rendering GeniusCharactersRace)
+        if: ${{ github.event.inputs.composition == 'GeniusCharactersRace' }}
+        run: npx remotion still build GeniusCharactersThumbnail out/genius-characters-thumbnail.png --overwrite
+
+      - name: Upload Genius Characters thumbnail artifact
+        if: ${{ github.event.inputs.composition == 'GeniusCharactersRace' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: genius-characters-thumbnail
+          path: out/genius-characters-thumbnail.png
 
       - name: Render NFL thumbnail (when rendering NflBarChartRace)
         if: ${{ github.event.inputs.composition == 'NflBarChartRace' }}
