@@ -7,12 +7,31 @@ import { ChessLineChartRace } from './ChessLineChart';
 import { ChessLineThumbnail } from './ChessLineThumbnail';
 import { NflComposition } from './NflComposition';
 import { NflThumbnail } from './NflThumbnail';
+import { GeniusCharactersComposition } from './GeniusCharactersComposition';
+import { GeniusCharactersThumbnail } from './GeniusCharactersThumbnail';
 import { TOTAL_RACE_DURATION_FRAMES, OUTRO_DURATION_IN_FRAMES } from './data';
 import { NFL_DURATION_IN_FRAMES, NFL_FPS } from './nflData';
+import { GENIUS_DURATION_IN_FRAMES, GENIUS_FPS } from './geniusCharactersData';
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="GeniusCharactersRace"
+        component={GeniusCharactersComposition}
+        durationInFrames={GENIUS_DURATION_IN_FRAMES}
+        fps={GENIUS_FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="GeniusCharactersThumbnail"
+        component={GeniusCharactersThumbnail}
+        durationInFrames={1}
+        fps={GENIUS_FPS}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="NflBarChartRace"
         component={NflComposition}

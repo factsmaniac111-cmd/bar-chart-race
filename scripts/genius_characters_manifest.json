@@ -1,0 +1,122 @@
+[
+  {
+    "id": "gregory_house",
+    "name": "Gregory House",
+    "file": "genius_characters/gregory_house.jpg",
+    "sourceTitle": "Dr. Gregory House (Hugh Laurie) [in-character]",
+    "bytes": 18182,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/0/1348.jpg"
+  },
+  {
+    "id": "dexter_morgan",
+    "name": "Dexter Morgan",
+    "file": "genius_characters/dexter_morgan.jpg",
+    "sourceTitle": "Dexter Morgan (Michael C. Hall) [in-character]",
+    "bytes": 24224,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/0/2226.jpg"
+  },
+  {
+    "id": "patrick_jane",
+    "name": "Patrick Jane",
+    "file": "genius_characters/patrick_jane.jpg",
+    "sourceTitle": "Patrick Jane (Simon Baker) [in-character]",
+    "bytes": 255913,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/182/455785.jpg"
+  },
+  {
+    "id": "l_lawliet",
+    "name": "L Lawliet",
+    "file": "genius_characters/l_lawliet.png",
+    "sourceTitle": "L Lawliet",
+    "bytes": 101207,
+    "url": "https://s4.anilist.co/file/anilistcdn/character/large/b71-1W4panC53vfs.png"
+  },
+  {
+    "id": "light_yagami",
+    "name": "Light Yagami",
+    "file": "genius_characters/light_yagami.png",
+    "sourceTitle": "Light Yagami",
+    "bytes": 111980,
+    "url": "https://s4.anilist.co/file/anilistcdn/character/large/b80-26EhwSsSqQ50.png"
+  },
+  {
+    "id": "shawn_spencer",
+    "name": "Shawn Spencer",
+    "file": "genius_characters/shawn_spencer.jpg",
+    "sourceTitle": "Shawn Spencer (James Roday Rodriguez) [in-character]",
+    "bytes": 50099,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/133/332804.jpg"
+  },
+  {
+    "id": "walter_white",
+    "name": "Walter White",
+    "file": "genius_characters/walter_white.jpg",
+    "sourceTitle": "Walter White (Bryan Cranston) [in-character]",
+    "bytes": 24107,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/0/2404.jpg"
+  },
+  {
+    "id": "sherlock_holmes",
+    "name": "Sherlock Holmes",
+    "file": "genius_characters/sherlock_holmes.jpg",
+    "sourceTitle": "Sherlock Holmes (Benedict Cumberbatch) [in-character]",
+    "bytes": 72390,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/91/228015.jpg"
+  },
+  {
+    "id": "hannibal_lecter",
+    "name": "Hannibal Lecter",
+    "file": "genius_characters/hannibal_lecter.jpg",
+    "sourceTitle": "Dr. Hannibal Lecter (Mads Mikkelsen) [in-character]",
+    "bytes": 22387,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/1/2840.jpg"
+  },
+  {
+    "id": "will_graham",
+    "name": "Will Graham",
+    "file": "genius_characters/will_graham.jpg",
+    "sourceTitle": "FBI Special Agent Will Graham (Hugh Dancy) [in-character]",
+    "bytes": 22035,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/1/2841.jpg"
+  },
+  {
+    "id": "rust_cohle",
+    "name": "Rust Cohle",
+    "file": "genius_characters/rust_cohle.png",
+    "sourceTitle": "Rust Cohle",
+    "bytes": 173538,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Rust_Cohle.png/330px-Rust_Cohle.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "thomas_shelby",
+    "name": "Thomas Shelby",
+    "file": "genius_characters/thomas_shelby.jpg",
+    "sourceTitle": "Tommy Shelby (Cillian Murphy) [in-character]",
+    "bytes": 257650,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/135/337778.jpg"
+  },
+  {
+    "id": "saul_goodman",
+    "name": "Saul Goodman",
+    "file": "genius_characters/saul_goodman.jpg",
+    "sourceTitle": "Jimmy McGill (Bob Odenkirk) [in-character]",
+    "bytes": 52288,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/45/113922.jpg"
+  },
+  {
+    "id": "joe_goldberg",
+    "name": "Joe Goldberg",
+    "file": "genius_characters/joe_goldberg.jpg",
+    "sourceTitle": "Joe Goldberg (Penn Badgley)",
+    "bytes": 23508,
+    "url": "https://static.tvmaze.com/uploads/images/original_untouched/167/417760.jpg"
+  },
+  {
+    "id": "ayanokoji_kiyotaka",
+    "name": "Ayanokoji Kiyotaka",
+    "file": "genius_characters/ayanokoji_kiyotaka.png",
+    "sourceTitle": "Kiyotaka Ayanokouji",
+    "bytes": 158374,
+    "url": "https://s4.anilist.co/file/anilistcdn/character/large/b123212-ewZgUQr9vvEM.png"
+  }
+]

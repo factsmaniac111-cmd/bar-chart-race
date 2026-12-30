@@ -1,0 +1,286 @@
+year,name,show,value,color
+2008,Gregory House,House M.D.,88,#3b82f6
+2008,Dexter Morgan,Dexter,82,#ef4444
+2008,Patrick Jane,The Mentalist,64,#f59e0b
+2008,L Lawliet,Death Note,59,#64748b
+2008,Light Yagami,Death Note,55,#991b1b
+2008,Shawn Spencer,Psych,46,#10b981
+2008,Walter White,Breaking Bad,38,#84cc16
+2008,Sherlock Holmes,BBC Sherlock,35,#0ea5e9
+2008,Hannibal Lecter,Hannibal,30,#7f1d1d
+2008,Will Graham,Hannibal,18,#475569
+2008,Rust Cohle,True Detective,0,#78716c
+2008,Thomas Shelby,Peaky Blinders,0,#334155
+2008,Saul Goodman,Better Call Saul,0,#eab308
+2008,Joe Goldberg,You,0,#ec4899
+2008,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2009,Patrick Jane,The Mentalist,94,#f59e0b
+2009,Gregory House,House M.D.,90,#3b82f6
+2009,Dexter Morgan,Dexter,85,#ef4444
+2009,L Lawliet,Death Note,57,#64748b
+2009,Light Yagami,Death Note,53,#991b1b
+2009,Walter White,Breaking Bad,48,#84cc16
+2009,Shawn Spencer,Psych,47,#10b981
+2009,Sherlock Holmes,BBC Sherlock,38,#0ea5e9
+2009,Saul Goodman,Better Call Saul,32,#eab308
+2009,Hannibal Lecter,Hannibal,29,#7f1d1d
+2009,Will Graham,Hannibal,18,#475569
+2009,Rust Cohle,True Detective,0,#78716c
+2009,Thomas Shelby,Peaky Blinders,0,#334155
+2009,Joe Goldberg,You,0,#ec4899
+2009,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2010,Patrick Jane,The Mentalist,96,#f59e0b
+2010,Sherlock Holmes,BBC Sherlock,91,#0ea5e9
+2010,Dexter Morgan,Dexter,87,#ef4444
+2010,Gregory House,House M.D.,84,#3b82f6
+2010,Walter White,Breaking Bad,62,#84cc16
+2010,L Lawliet,Death Note,56,#64748b
+2010,Light Yagami,Death Note,52,#991b1b
+2010,Shawn Spencer,Psych,48,#10b981
+2010,Saul Goodman,Better Call Saul,38,#eab308
+2010,Hannibal Lecter,Hannibal,28,#7f1d1d
+2010,Will Graham,Hannibal,18,#475569
+2010,Rust Cohle,True Detective,0,#78716c
+2010,Thomas Shelby,Peaky Blinders,0,#334155
+2010,Joe Goldberg,You,0,#ec4899
+2010,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2011,Patrick Jane,The Mentalist,93,#f59e0b
+2011,Sherlock Holmes,BBC Sherlock,93,#0ea5e9
+2011,Dexter Morgan,Dexter,88,#ef4444
+2011,Gregory House,House M.D.,79,#3b82f6
+2011,Walter White,Breaking Bad,74,#84cc16
+2011,L Lawliet,Death Note,55,#64748b
+2011,Light Yagami,Death Note,51,#991b1b
+2011,Shawn Spencer,Psych,49,#10b981
+2011,Saul Goodman,Better Call Saul,42,#eab308
+2011,Hannibal Lecter,Hannibal,28,#7f1d1d
+2011,Will Graham,Hannibal,18,#475569
+2011,Rust Cohle,True Detective,0,#78716c
+2011,Thomas Shelby,Peaky Blinders,0,#334155
+2011,Joe Goldberg,You,0,#ec4899
+2011,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2012,Sherlock Holmes,BBC Sherlock,100,#0ea5e9
+2012,Dexter Morgan,Dexter,89,#ef4444
+2012,Patrick Jane,The Mentalist,86,#f59e0b
+2012,Walter White,Breaking Bad,85,#84cc16
+2012,Gregory House,House M.D.,74,#3b82f6
+2012,L Lawliet,Death Note,54,#64748b
+2012,Light Yagami,Death Note,50,#991b1b
+2012,Shawn Spencer,Psych,48,#10b981
+2012,Saul Goodman,Better Call Saul,45,#eab308
+2012,Hannibal Lecter,Hannibal,30,#7f1d1d
+2012,Will Graham,Hannibal,20,#475569
+2012,Rust Cohle,True Detective,0,#78716c
+2012,Thomas Shelby,Peaky Blinders,0,#334155
+2012,Joe Goldberg,You,0,#ec4899
+2012,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2013,Walter White,Breaking Bad,100,#84cc16
+2013,Sherlock Holmes,BBC Sherlock,95,#0ea5e9
+2013,Patrick Jane,The Mentalist,84,#f59e0b
+2013,Dexter Morgan,Dexter,82,#ef4444
+2013,Hannibal Lecter,Hannibal,68,#7f1d1d
+2013,Gregory House,House M.D.,58,#3b82f6
+2013,Will Graham,Hannibal,55,#475569
+2013,L Lawliet,Death Note,53,#64748b
+2013,Thomas Shelby,Peaky Blinders,52,#334155
+2013,Saul Goodman,Better Call Saul,50,#eab308
+2013,Light Yagami,Death Note,49,#991b1b
+2013,Shawn Spencer,Psych,46,#10b981
+2013,Rust Cohle,True Detective,0,#78716c
+2013,Joe Goldberg,You,0,#ec4899
+2013,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2014,Sherlock Holmes,BBC Sherlock,96,#0ea5e9
+2014,Walter White,Breaking Bad,88,#84cc16
+2014,Patrick Jane,The Mentalist,78,#f59e0b
+2014,Rust Cohle,True Detective,78,#78716c
+2014,Hannibal Lecter,Hannibal,74,#7f1d1d
+2014,Dexter Morgan,Dexter,64,#ef4444
+2014,Will Graham,Hannibal,62,#475569
+2014,Thomas Shelby,Peaky Blinders,62,#334155
+2014,Gregory House,House M.D.,52,#3b82f6
+2014,L Lawliet,Death Note,52,#64748b
+2014,Saul Goodman,Better Call Saul,52,#eab308
+2014,Light Yagami,Death Note,48,#991b1b
+2014,Shawn Spencer,Psych,45,#10b981
+2014,Joe Goldberg,You,0,#ec4899
+2014,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2015,Sherlock Holmes,BBC Sherlock,86,#0ea5e9
+2015,Walter White,Breaking Bad,79,#84cc16
+2015,Hannibal Lecter,Hannibal,72,#7f1d1d
+2015,Patrick Jane,The Mentalist,71,#f59e0b
+2015,Saul Goodman,Better Call Saul,71,#eab308
+2015,Thomas Shelby,Peaky Blinders,68,#334155
+2015,Will Graham,Hannibal,60,#475569
+2015,Dexter Morgan,Dexter,56,#ef4444
+2015,Rust Cohle,True Detective,54,#78716c
+2015,L Lawliet,Death Note,50,#64748b
+2015,Gregory House,House M.D.,48,#3b82f6
+2015,Light Yagami,Death Note,47,#991b1b
+2015,Shawn Spencer,Psych,36,#10b981
+2015,Joe Goldberg,You,0,#ec4899
+2015,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2016,Sherlock Holmes,BBC Sherlock,88,#0ea5e9
+2016,Thomas Shelby,Peaky Blinders,76,#334155
+2016,Walter White,Breaking Bad,73,#84cc16
+2016,Saul Goodman,Better Call Saul,68,#eab308
+2016,Hannibal Lecter,Hannibal,55,#7f1d1d
+2016,Patrick Jane,The Mentalist,52,#f59e0b
+2016,Dexter Morgan,Dexter,51,#ef4444
+2016,L Lawliet,Death Note,48,#64748b
+2016,Gregory House,House M.D.,45,#3b82f6
+2016,Light Yagami,Death Note,45,#991b1b
+2016,Will Graham,Hannibal,44,#475569
+2016,Rust Cohle,True Detective,42,#78716c
+2016,Shawn Spencer,Psych,32,#10b981
+2016,Joe Goldberg,You,0,#ec4899
+2016,Ayanokoji Kiyotaka,Classroom of the Elite,0,#a855f7
+2017,Sherlock Holmes,BBC Sherlock,91,#0ea5e9
+2017,Thomas Shelby,Peaky Blinders,82,#334155
+2017,Walter White,Breaking Bad,70,#84cc16
+2017,Saul Goodman,Better Call Saul,70,#eab308
+2017,Hannibal Lecter,Hannibal,49,#7f1d1d
+2017,Dexter Morgan,Dexter,48,#ef4444
+2017,L Lawliet,Death Note,47,#64748b
+2017,Patrick Jane,The Mentalist,46,#f59e0b
+2017,Light Yagami,Death Note,44,#991b1b
+2017,Gregory House,House M.D.,43,#3b82f6
+2017,Will Graham,Hannibal,38,#475569
+2017,Rust Cohle,True Detective,38,#78716c
+2017,Shawn Spencer,Psych,34,#10b981
+2017,Ayanokoji Kiyotaka,Classroom of the Elite,28,#a855f7
+2017,Joe Goldberg,You,0,#ec4899
+2018,Thomas Shelby,Peaky Blinders,86,#334155
+2018,Saul Goodman,Better Call Saul,74,#eab308
+2018,Sherlock Holmes,BBC Sherlock,72,#0ea5e9
+2018,Walter White,Breaking Bad,68,#84cc16
+2018,Joe Goldberg,You,58,#ec4899
+2018,Dexter Morgan,Dexter,46,#ef4444
+2018,L Lawliet,Death Note,46,#64748b
+2018,Hannibal Lecter,Hannibal,45,#7f1d1d
+2018,Patrick Jane,The Mentalist,44,#f59e0b
+2018,Light Yagami,Death Note,43,#991b1b
+2018,Gregory House,House M.D.,41,#3b82f6
+2018,Rust Cohle,True Detective,36,#78716c
+2018,Will Graham,Hannibal,34,#475569
+2018,Ayanokoji Kiyotaka,Classroom of the Elite,32,#a855f7
+2018,Shawn Spencer,Psych,31,#10b981
+2019,Thomas Shelby,Peaky Blinders,94,#334155
+2019,Joe Goldberg,You,76,#ec4899
+2019,Walter White,Breaking Bad,72,#84cc16
+2019,Saul Goodman,Better Call Saul,72,#eab308
+2019,Sherlock Holmes,BBC Sherlock,65,#0ea5e9
+2019,L Lawliet,Death Note,48,#64748b
+2019,Rust Cohle,True Detective,48,#78716c
+2019,Light Yagami,Death Note,46,#991b1b
+2019,Dexter Morgan,Dexter,45,#ef4444
+2019,Hannibal Lecter,Hannibal,44,#7f1d1d
+2019,Patrick Jane,The Mentalist,43,#f59e0b
+2019,Gregory House,House M.D.,40,#3b82f6
+2019,Ayanokoji Kiyotaka,Classroom of the Elite,36,#a855f7
+2019,Will Graham,Hannibal,32,#475569
+2019,Shawn Spencer,Psych,29,#10b981
+2020,Thomas Shelby,Peaky Blinders,96,#334155
+2020,Saul Goodman,Better Call Saul,78,#eab308
+2020,Walter White,Breaking Bad,76,#84cc16
+2020,Joe Goldberg,You,70,#ec4899
+2020,Sherlock Holmes,BBC Sherlock,63,#0ea5e9
+2020,L Lawliet,Death Note,54,#64748b
+2020,Light Yagami,Death Note,53,#991b1b
+2020,Dexter Morgan,Dexter,49,#ef4444
+2020,Patrick Jane,The Mentalist,47,#f59e0b
+2020,Hannibal Lecter,Hannibal,46,#7f1d1d
+2020,Rust Cohle,True Detective,44,#78716c
+2020,Gregory House,House M.D.,42,#3b82f6
+2020,Ayanokoji Kiyotaka,Classroom of the Elite,42,#a855f7
+2020,Will Graham,Hannibal,34,#475569
+2020,Shawn Spencer,Psych,32,#10b981
+2021,Thomas Shelby,Peaky Blinders,95,#334155
+2021,Joe Goldberg,You,82,#ec4899
+2021,Walter White,Breaking Bad,80,#84cc16
+2021,Saul Goodman,Better Call Saul,80,#eab308
+2021,Dexter Morgan,Dexter,74,#ef4444
+2021,Sherlock Holmes,BBC Sherlock,62,#0ea5e9
+2021,L Lawliet,Death Note,58,#64748b
+2021,Light Yagami,Death Note,57,#991b1b
+2021,Patrick Jane,The Mentalist,56,#f59e0b
+2021,Hannibal Lecter,Hannibal,48,#7f1d1d
+2021,Ayanokoji Kiyotaka,Classroom of the Elite,48,#a855f7
+2021,Gregory House,House M.D.,46,#3b82f6
+2021,Rust Cohle,True Detective,42,#78716c
+2021,Will Graham,Hannibal,36,#475569
+2021,Shawn Spencer,Psych,30,#10b981
+2022,Thomas Shelby,Peaky Blinders,100,#334155
+2022,Saul Goodman,Better Call Saul,92,#eab308
+2022,Walter White,Breaking Bad,88,#84cc16
+2022,Joe Goldberg,You,72,#ec4899
+2022,Patrick Jane,The Mentalist,68,#f59e0b
+2022,Dexter Morgan,Dexter,65,#ef4444
+2022,Sherlock Holmes,BBC Sherlock,61,#0ea5e9
+2022,Light Yagami,Death Note,61,#991b1b
+2022,L Lawliet,Death Note,60,#64748b
+2022,Ayanokoji Kiyotaka,Classroom of the Elite,58,#a855f7
+2022,Hannibal Lecter,Hannibal,50,#7f1d1d
+2022,Gregory House,House M.D.,49,#3b82f6
+2022,Rust Cohle,True Detective,41,#78716c
+2022,Will Graham,Hannibal,38,#475569
+2022,Shawn Spencer,Psych,29,#10b981
+2023,Thomas Shelby,Peaky Blinders,92,#334155
+2023,Saul Goodman,Better Call Saul,84,#eab308
+2023,Walter White,Breaking Bad,82,#84cc16
+2023,Joe Goldberg,You,78,#ec4899
+2023,Patrick Jane,The Mentalist,74,#f59e0b
+2023,Sherlock Holmes,BBC Sherlock,64,#0ea5e9
+2023,Light Yagami,Death Note,63,#991b1b
+2023,Dexter Morgan,Dexter,62,#ef4444
+2023,L Lawliet,Death Note,62,#64748b
+2023,Ayanokoji Kiyotaka,Classroom of the Elite,62,#a855f7
+2023,Gregory House,House M.D.,52,#3b82f6
+2023,Hannibal Lecter,Hannibal,52,#7f1d1d
+2023,Rust Cohle,True Detective,43,#78716c
+2023,Will Graham,Hannibal,40,#475569
+2023,Shawn Spencer,Psych,28,#10b981
+2024,Thomas Shelby,Peaky Blinders,88,#334155
+2024,Saul Goodman,Better Call Saul,79,#eab308
+2024,Patrick Jane,The Mentalist,78,#f59e0b
+2024,Walter White,Breaking Bad,78,#84cc16
+2024,Dexter Morgan,Dexter,72,#ef4444
+2024,Joe Goldberg,You,70,#ec4899
+2024,Sherlock Holmes,BBC Sherlock,68,#0ea5e9
+2024,Ayanokoji Kiyotaka,Classroom of the Elite,68,#a855f7
+2024,Light Yagami,Death Note,66,#991b1b
+2024,L Lawliet,Death Note,64,#64748b
+2024,Gregory House,House M.D.,55,#3b82f6
+2024,Hannibal Lecter,Hannibal,54,#7f1d1d
+2024,Rust Cohle,True Detective,49,#78716c
+2024,Will Graham,Hannibal,42,#475569
+2024,Shawn Spencer,Psych,28,#10b981
+2025,Dexter Morgan,Dexter,88,#ef4444
+2025,Thomas Shelby,Peaky Blinders,86,#334155
+2025,Patrick Jane,The Mentalist,81,#f59e0b
+2025,Saul Goodman,Better Call Saul,77,#eab308
+2025,Walter White,Breaking Bad,76,#84cc16
+2025,Joe Goldberg,You,76,#ec4899
+2025,Sherlock Holmes,BBC Sherlock,72,#0ea5e9
+2025,Light Yagami,Death Note,68,#991b1b
+2025,Ayanokoji Kiyotaka,Classroom of the Elite,67,#a855f7
+2025,L Lawliet,Death Note,65,#64748b
+2025,Gregory House,House M.D.,57,#3b82f6
+2025,Hannibal Lecter,Hannibal,55,#7f1d1d
+2025,Rust Cohle,True Detective,50,#78716c
+2025,Will Graham,Hannibal,43,#475569
+2025,Shawn Spencer,Psych,27,#10b981
+2026,Dexter Morgan,Dexter,86,#ef4444
+2026,Thomas Shelby,Peaky Blinders,84,#334155
+2026,Patrick Jane,The Mentalist,79,#f59e0b
+2026,Sherlock Holmes,BBC Sherlock,76,#0ea5e9
+2026,Saul Goodman,Better Call Saul,75,#eab308
+2026,Walter White,Breaking Bad,74,#84cc16
+2026,Light Yagami,Death Note,69,#991b1b
+2026,Joe Goldberg,You,68,#ec4899
+2026,L Lawliet,Death Note,66,#64748b
+2026,Ayanokoji Kiyotaka,Classroom of the Elite,65,#a855f7
+2026,Gregory House,House M.D.,56,#3b82f6
+2026,Hannibal Lecter,Hannibal,56,#7f1d1d
+2026,Rust Cohle,True Detective,48,#78716c
+2026,Will Graham,Hannibal,44,#475569
+2026,Shawn Spencer,Psych,27,#10b981
